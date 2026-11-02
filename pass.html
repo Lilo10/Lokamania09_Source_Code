@@ -113,6 +113,22 @@ h2 em{font-style:normal;color:var(--royal-t)}
 .perk.hero-perk{background:linear-gradient(140deg,#f6fff0,#e3f5f7)}
 .perk .badge-new{position:absolute;top:-14px;right:16px;background:var(--royal-s);border:2px solid var(--outline);border-radius:999px;padding:3px 10px;font-size:.66rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;transform:rotate(6deg)}
 
+/* ---------- surprise discount ---------- */
+.surprise{display:grid;grid-template-columns:2fr 1fr;gap:22px;align-items:stretch}
+.ticket{display:grid;grid-template-columns:150px 1fr;background:#fff;color:var(--navy);border:2.5px solid var(--outline);border-radius:22px;box-shadow:7px 7px 0 var(--outline);transform:rotate(-1deg);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.ticket:hover{transform:rotate(0) translateY(-4px);box-shadow:10px 10px 0 var(--outline)}
+.ticket-stub{display:grid;place-items:center;border-right:2.5px dashed var(--outline);font-size:4rem;font-weight:900;color:var(--royal);position:relative}
+.ticket-stub:before,.ticket-stub:after{content:"";position:absolute;right:-12px;width:22px;height:22px;border-radius:50%;background:#04141c;border:2.5px solid var(--outline)}
+.ticket-stub:before{top:-13px}.ticket-stub:after{bottom:-13px}
+.ticket-body{background:var(--royal);color:#fff;padding:26px 28px;display:flex;flex-direction:column;justify-content:center}
+.ticket-body small{font-size:.72rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--royal-s)}
+.ticket-body h3{margin:8px 0 8px;font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1;font-weight:900;text-transform:uppercase;letter-spacing:-.03em}
+.ticket-body p{margin:0;color:#e6e9ff;font-weight:600}
+.surprise .perk.cta-card{transform:rotate(1.2deg)}
+.brands{list-style:none;margin:6px 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.brands li{background:rgba(255,255,255,.12);border:1.5px solid rgba(205,210,255,.55);border-radius:999px;padding:5px 12px;font-weight:800;font-size:.82rem;letter-spacing:.02em;white-space:nowrap}
+@media(max-width:860px){.surprise{grid-template-columns:1fr}}
+@media(max-width:600px){.ticket{grid-template-columns:84px 1fr}.ticket-stub{font-size:2.6rem}.ticket-body{padding:20px 18px}}
 /* ---------- how it works ---------- */
 .how-it{background:linear-gradient(150deg,#0a2f3f,#05202a 54%,#03131a);border-block:1px solid var(--line)}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px;counter-reset:s}
@@ -132,7 +148,7 @@ h2 em{font-style:normal;color:var(--royal-t)}
 .form-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;background:var(--navy);color:var(--white);border-bottom:2.5px solid var(--outline)}
 .form-head b{font-weight:900;text-transform:uppercase;letter-spacing:.04em}
 .dots{display:flex;gap:6px}.dots i{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--outline);background:var(--royal)}.dots i:nth-child(2){background:var(--ice)}.dots i:nth-child(3){background:#fff}
-.form-card iframe{display:block;width:100%;height:2171px;border:0;background:var(--white)}
+.form-card iframe{display:block;width:100%;height:2351px;border:0;background:var(--white)}
 .form-foot{padding:14px 20px;background:var(--frost);color:var(--navy);font-size:.88rem;font-weight:700;border-top:1px solid #9fd8dd}
 .form-foot a{color:#0e7d8c;text-decoration:underline;text-underline-offset:3px}
 
@@ -175,7 +191,7 @@ h2 em{font-style:normal;color:var(--royal-t)}
   .perks{padding-top:80px}
   .cd{min-width:64px}.cd b{font-size:1.55rem}
   .grid{grid-template-columns:1fr}
-  .form-card iframe{height:2300px}
+  .form-card iframe{height:2500px}
   .footin{flex-direction:column;align-items:flex-start}
   .mcta{display:flex;position:fixed;left:16px;right:16px;bottom:14px;z-index:40;justify-content:center;transition:opacity .2s,transform .2s}
   .mcta.off{opacity:0;transform:translateY(20px);pointer-events:none}
@@ -222,8 +238,8 @@ h2 em{font-style:normal;color:var(--royal-t)}
 
 <div class="ticker" aria-hidden="true">
   <div class="ticker-track">
-    <span>Free entry</span><span>Lineup 24h early</span><span>Double spin</span><span>Free drink or treat</span><span>EGP 100–200 off</span><span>Mystery 10–20% off</span><span>Tote or sticker pack</span>
-    <span>Free entry</span><span>Lineup 24h early</span><span>Double spin</span><span>Free drink or treat</span><span>EGP 100–200 off</span><span>Mystery 10–20% off</span><span>Tote or sticker pack</span>
+    <span>Free entry</span><span>Surprise brand discount</span><span>Registrants-only channel</span>
+    <span>Free entry</span><span>Surprise brand discount</span><span>Registrants-only channel</span>
   </div>
 </div>
 
@@ -231,57 +247,21 @@ h2 em{font-style:normal;color:var(--royal-t)}
   <div class="wrap">
     <div class="eyebrow">What you unlock</div>
     <div class="perks-head"><h2>Endless perks.<br><em>Zero cost.</em></h2><img class="nine" src="/assets/frost/nine.png" alt="09"></div>
-    <p class="intro">Everyone on the list gets two perks. On top of that, every sign-up unlocks a surprise <b>Frost Pack</b> with one extra perk, revealed in your welcome email.</p>
+    <p class="intro">Every sign-up gets a surprise <b>discount off one of our brands at Lokamania 09</b>, revealed when you come to the Lokamania booth. Plus, join our <b>WhatsApp channel</b> for drops, deals and all the Lokamania updates.</p>
+    <div class="hero-actions" style="justify-content:flex-start;margin-top:18px"><a class="btn sm" href="https://whatsapp.com/channel/0029Vb9Ic9jEquiPJsH7oH0G" target="_blank" rel="noopener">Join the WhatsApp channel 💬</a></div>
 
-    <div class="subhead"><span class="tag-all">For everyone</span><h3>On the list = you get these</h3></div>
-    <div class="grid" id="grid-all">
-      <article class="perk everyone">
-        <div class="perk-top"><div class="emoji" aria-hidden="true">📣</div></div>
-        <span class="grp" style="background:var(--royal-s)">Everyone</span>
-        <h3>Lineup first</h3>
-        <p>See the full brand lineup 24 hours before it goes public.</p>
+    <div class="subhead"><span class="tag-pack">+1 surprise</span><h3>Plus one surprise voucher 👀</h3></div>
+    <div class="surprise" id="grid">
+      <article class="ticket">
+        <div class="ticket-stub" aria-hidden="true">?</div>
+        <div class="ticket-body">
+          <small>Your surprise voucher</small>
+          <h3>A discount off one of these brands at Lokamania 09</h3>
+          <ul class="brands"><li>Linu</li><li>Oudies</li><li>The Free Life</li><li>NUA</li><li>MIKA Cosmetics</li><li>HELIO</li><li>WE WEAR</li><li>Goated</li><li>Getwinn</li><li>Peer</li><li>Dolly</li><li>Pearl</li><li>Rya</li><li>Joviality</li><li>By Menna Mohsen</li><li>Sorella</li><li>Duality</li><li>Salty</li><li>Notish</li><li>Amici</li><li>Huqqabaz</li><li>Elle Salon</li></ul>
+          <p>Which one? That's the surprise. Find out at the Lokamania booth.</p>
+        </div>
       </article>
-      <article class="perk everyone">
-        <div class="perk-top"><div class="emoji" aria-hidden="true">💬</div></div>
-        <span class="grp" style="background:var(--royal-s)">Everyone</span>
-        <h3>Registrants-only channel</h3>
-        <p>A WhatsApp community or Instagram broadcast with drops, deals and announcements.</p>
-      </article>
-    </div>
-
-    <div class="subhead"><span class="tag-pack">+1 surprise</span><h3>Plus one Frost Pack. Which one's yours? 👀</h3></div>
-    <div class="grid" id="grid">
-      <article class="perk ">
-        <div class="perk-top"><div class="emoji" aria-hidden="true">🎡</div></div>
-        <span class="grp" style="background:#e3f5f7">❄️ Snowflake Pack</span>
-        <h3>Double spin</h3>
-        <p>Two spins at Spin &amp; Win instead of one. Double the luck.</p>
-      </article>
-      <article class="perk ">
-        <div class="perk-top"><div class="emoji" aria-hidden="true">👜</div></div>
-        <span class="grp" style="background:#93c3df">🧊 Icicle Pack</span>
-        <h3>Tote bag or sticker pack</h3>
-        <p>A Lokamania tote bag or sticker pack, while stocks last each day.</p>
-      </article>
-      <article class="perk ">
-        <div class="perk-top"><div class="emoji" aria-hidden="true">🍩</div></div>
-        <span class="grp" style="background:#ffd59e">🔥 Fireside Pack</span>
-        <h3>Food or drink treat</h3>
-        <p>A free drink, or a discount on a drink or a sweet treat like a donut or dessert, at one of our F&amp;B partners at U Venues.</p>
-      </article>
-      <article class="perk ">
-        <div class="perk-top"><div class="emoji" aria-hidden="true">💸</div></div>
-        <span class="grp" style="background:#cdd2ff">🌨️ Blizzard Pack</span>
-        <h3>Registration voucher</h3>
-        <p>EGP 100–200 off at selected brands.</p>
-      </article>
-      <article class="perk ">
-        <div class="perk-top"><div class="emoji" aria-hidden="true">🔮</div></div>
-        <span class="grp" style="background:#c9b8ff">🌫️ Whiteout Pack</span>
-        <h3>Mystery discount</h3>
-        <p>10–20% off at selected brands. Your exact percentage is a surprise until you collect your voucher.</p>
-      </article>
-      <article class="perk cta-card" data-g="cta"><div class="emoji" aria-hidden="true">❄️</div><h3>Which pack is yours?</h3><p>Sign up in one minute to find out. It's free.</p><a class="btn sm" href="#join">Join the list →</a></article>
+      <article class="perk cta-card"><div class="emoji" aria-hidden="true">❄️</div><h3>Which brand is yours?</h3><p>Sign up in one minute to find out. It's free.</p><a class="btn sm" href="#join">Join the list →</a></article>
     </div>
   </div>
 </section>
@@ -292,8 +272,8 @@ h2 em{font-style:normal;color:var(--royal-t)}
     <h2>Easy as <em>1, 2, 3</em></h2>
     <div class="steps">
       <div class="step"><h3>Sign up</h3><p>Fill in the form below. It takes about a minute and it's free.</p></div>
-      <div class="step"><h3>Reveal your pack</h3><p>Check your inbox. Your welcome email reveals your Frost Pack, your surprise perk, your pass code and your channel link.</p></div>
-      <div class="step"><h3>Grab your voucher</h3><p>Come on 6 or 7 Nov and show your email at the Lokamania booth to collect your physical voucher. That voucher is what you redeem, not the email.</p></div>
+      <div class="step"><h3>Come to the booth</h3><p>Come to the Lokamania booth at U Venues on 6 or 7 Nov and give us your name and phone number.</p></div>
+      <div class="step"><h3>Reveal your voucher</h3><p>We'll reveal your surprise brand and hand you your physical voucher. Then redeem it at the brand's booth.</p></div>
     </div>
   </div>
 </section>
@@ -304,12 +284,12 @@ h2 em{font-style:normal;color:var(--royal-t)}
       <img class="join-deer" src="/assets/frost/reindeer.png" alt="" aria-hidden="true">
       <div class="eyebrow">Join the list</div>
       <h2>Get your <em>extras</em> ❄</h2>
-      <p class="intro">You don't need the Frost List to get in, because doors are open to everyone. Signing up just means you show up with a Frost Pack.</p>
+      <p class="intro">You don't need the Frost List to get in, because doors are open to everyone. Signing up just means a brand voucher is waiting for you at our booth.</p>
       <ul class="checklist">
         <li>100% free, no ticket needed</li>
-        <li>Lineup first + the registrants-only channel</li>
-        <li>A surprise Frost Pack in your inbox</li>
-        <li>Use the email you actually check, because that's where your pack lands</li>
+        <li>A surprise discount off one of our brands</li>
+        <li>Collect it at the Lokamania booth with your name and phone number</li>
+        <li>Use your real phone number, because that's how we find your voucher</li>
       </ul>
     </div>
     <div class="form-card">
@@ -329,9 +309,9 @@ h2 em{font-style:normal;color:var(--royal-t)}
     <div>
       <details open><summary>Do I need the Frost List to get in?</summary><p>No. Entry is free and open to everyone at any time on both days. The list never affects getting in; it only adds extras.</p></details>
       <details><summary>Does it cost anything?</summary><p>No. Signing up is free, and so are the perks.</p></details>
-      <details><summary>Do I get every perk?</summary><p>Everyone on the list gets the lineup first and access to the registrants-only channel. On top of that, each sign-up gets one Frost Pack with one surprise perk, and your welcome email tells you which one. One pack per person.</p></details>
-      <details><summary>How do I claim my perk?</summary><p>Head to the Lokamania booth on 6 or 7 Nov, show your welcome email and pass code, and collect your physical voucher. Then redeem that voucher for your perk. Showing the email alone won't get you the perk, so make sure you pick up your voucher first. The lineup and the channel link come to you by email.</p></details>
-      <details><summary>Are the totes and sticker packs guaranteed?</summary><p>They're given while stocks last each day, so come early to be safe.</p></details>
+      <details><summary>Do I get every perk?</summary><p>Each sign-up gets one surprise discount off one of our brands at Lokamania 09, revealed at the Lokamania booth. Everyone can also join our WhatsApp channel. One voucher per person: each email address and phone number can only register once.</p></details>
+      <details><summary>How do I claim my perk?</summary><p>Head to the Lokamania booth on 6 or 7 Nov and give us your name and phone number. We'll reveal your surprise brand and hand you your physical voucher. Then redeem it at the brand's booth. Brands only accept the physical voucher, so make sure you pick it up first.</p></details>
+      <details><summary>Which brand will I get?</summary><p>One of these: Linu, Oudies, The Free Life, NUA, MIKA Cosmetics, HELIO, WE WEAR, Goated, Getwinn, Peer, Dolly, Pearl, Rya, Joviality, By Menna Mohsen, Sorella, Duality, Salty, Notish, Amici, Huqqabaz or Elle Salon. It's picked at random when you sign up and revealed at the Lokamania booth. Vouchers are limited. Once they're all claimed, you can still spin the wheel at our booth for goodies and discounts.</p></details>
     </div>
   </div>
 </section>
