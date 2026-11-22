@@ -2,336 +2,471 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Frost List · Lokamania 09</title>
-<meta name="description" content="Free pre-registration for Lokamania 09, 6–7 November 2026 at U Venues. Doors are open to everyone. The Frost List gets you the extras.">
-<meta name="theme-color" content="#03131a">
-<link rel="icon" type="image/png" href="/assets/frost/logo-small.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Loka Haul · Lokamania 10</title>
+<meta name="description" content="Free pre-registration for Lokamania 10, Black Friday weekend, November 26.27.28 at Majarrah, Sheikh Zayed. Doors are open to everyone. Sign up for The Loka Haul and a surprise brand voucher is waiting for you.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Loka Haul · Lokamania 10">
+<meta property="og:description" content="Free entry. Sign up and a surprise brand voucher is waiting for you at the Lokamania booth. November 26.27.28 · Majarrah, Sheikh Zayed.">
+<meta property="og:url" content="https://mylokamania.com/pass">
+<meta property="og:image" content="https://mylokamania.com/assets/lm10/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="/assets/lm10/favicon.png">
+<link rel="apple-touch-icon" href="/assets/lm10/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Rye&display=swap">
 <style>
+/* Lokamania 10 · /pass. Same casino-marquee system as the home page:
+   black room, red neon, brass trims, cream playing-card paper. */
 :root{
-  --ink:#03131a;--navy:#0a2733;--deep:#05202a;--blue:#2fa9b8;--chrome:#5b93b8;--sky:#93c3df;
-  --ice:#a8e4e8;--frost:#e3f5f7;--white:#f8fbff;--muted:#a4bec7;--royal:#2430b4;--royal-t:#a3acff;--royal-s:#cdd2ff;--red:#e8202f;
-  --line:rgba(128,192,192,.28);--outline:#02090c;
+  --room:#000;--table:#110e0c;--red:#e5332a;--red-deep:#a81f18;--gold:#d6ab55;--cream:#f6ead0;--muted:#b8ab95;
+  --line:rgba(214,171,85,.28);
+  --display:"Archivo",Inter,"Helvetica Neue",Arial,sans-serif;
+  --saloon:"Rye",Georgia,"Times New Roman",serif;
+  color-scheme:dark;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;overflow-x:clip}
-body{margin:0;background:var(--ink);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.5;overflow-x:clip}
-a{color:inherit;text-decoration:none}
+body{margin:0;background:var(--room);color:var(--cream);font-family:var(--display);font-size:16px;line-height:1.6;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--red)}
 img{max-width:100%;display:block}
-.wrap{width:min(1160px,calc(100% - 32px));margin:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-stretch:85%;font-weight:900;text-transform:uppercase;letter-spacing:-.035em;line-height:.95;margin:0;text-wrap:balance}
+.eyebrow{font-family:var(--saloon);color:var(--gold);font-size:15px;letter-spacing:.06em;margin:0 0 14px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 
+/* ticker */
+.ticker{background:var(--red);overflow:hidden;white-space:nowrap;font-stretch:80%;font-weight:900;text-transform:uppercase;letter-spacing:.02em;font-size:14px;padding-block:9px;position:sticky;top:env(safe-area-inset-top,0px);z-index:30}
+.ticker .run{display:inline-flex;gap:28px;padding-left:28px;animation:run 50s linear infinite}
+.ticker span::after{content:"♦";margin-left:28px;opacity:.7}
+@keyframes run{to{transform:translateX(-50%)}}
 
-/* ---------- nav ---------- */
-.nav{position:sticky;top:0;z-index:30;background:rgba(2,16,22,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.navin{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.nav-logo{width:96px}
-.nav-links{display:flex;gap:18px;align-items:center;font-weight:800;font-size:.85rem}
-.nav-links .hide-sm{color:var(--muted)}
-.nav-links .hide-sm:hover{color:var(--white)}
+/* nav */
+nav{border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+nav .brand{display:flex;align-items:center;gap:6px}
+nav .brand img{height:26px;width:auto}
+nav .brand img.nb{height:30px}
+nav ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:26px;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+nav ul a{color:var(--muted)}
+nav ul a:hover{color:var(--cream)}
 
-/* ---------- buttons & stickers ---------- */
-.btn{display:inline-flex;align-items:center;gap:8px;justify-content:center;font-weight:900;text-transform:uppercase;letter-spacing:.04em;font-size:.9rem;padding:14px 22px;border-radius:999px;border:2.5px solid var(--outline);background:var(--royal);color:#fff;box-shadow:4px 4px 0 var(--outline);transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--outline)}
-.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--outline)}
-.btn.ghost{background:transparent;color:var(--white);border-color:var(--ice);box-shadow:none}
-.btn.ghost:hover{background:rgba(168,228,232,.1)}
-.btn.sm{padding:9px 15px;font-size:.78rem;box-shadow:3px 3px 0 var(--outline)}
-.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;font-weight:900;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-stretch:90%;font-weight:900;text-transform:uppercase;letter-spacing:.04em;border-radius:999px;padding:15px 26px;font-size:15px;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:var(--cream);box-shadow:0 0 0 4px rgba(229,51,42,.18),0 14px 40px rgba(229,51,42,.35)}
+.btn-red:hover{background:#f0443a}
+.btn-ghost{border-color:var(--gold);color:var(--gold)}
+.btn-ghost:hover{background:rgba(214,171,85,.1)}
+.btn.sm{padding:10px 18px;font-size:12px}
+nav ul a.btn{color:var(--cream)}
 
-/* ---------- hero ---------- */
-.hero{position:relative;overflow:hidden;padding:46px 0 70px;
-  background:radial-gradient(circle at 50% 30%,rgba(47,169,184,.42),transparent 38%),radial-gradient(circle at 90% 85%,rgba(36,48,180,.28),transparent 30%),linear-gradient(160deg,#020d12,#0a2b38 55%,#04151a)}
-.hero:before{content:"";position:absolute;inset:-40%;background:repeating-conic-gradient(from 25deg,rgba(96,192,192,.05) 0deg 8deg,transparent 8deg 19deg);filter:blur(8px);animation:spin 40s linear infinite}
-.hero-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center}
-.free-tag{background:var(--frost);color:var(--navy);border:2.5px solid var(--outline);box-shadow:3px 3px 0 var(--outline);transform:rotate(-3deg)}
-.free-tag b{color:#0e7d8c}
-.hero-logo{width:min(440px,78vw);margin:18px 0 6px;filter:drop-shadow(0 16px 22px rgba(0,0,0,.5));animation:float 5s ease-in-out infinite}
-.hero h1{margin:6px 0 0;font-size:clamp(2.6rem,9vw,5.6rem);line-height:.9;letter-spacing:-.05em;text-transform:uppercase;font-weight:900;
-  background:linear-gradient(115deg,#5b93b8 0%,#e9f6ff 28%,#7fb3d3 46%,#ffffff 62%,#5b93b8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
-  -webkit-text-stroke:0;filter:drop-shadow(3px 4px 0 var(--outline))}
-.hero h1 span{display:inline-block;-webkit-text-fill-color:initial;color:var(--royal-t);filter:none;transform:rotate(12deg);font-size:.7em;vertical-align:middle}
-.tagline{font-size:clamp(1.05rem,3.4vw,1.4rem);font-weight:800;max-width:620px;margin:18px auto 6px;color:#d4e7ea}
-.tagline mark{background:var(--royal);color:#fff;padding:0 8px;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.date-chip{margin:14px 0 26px;background:rgba(9,32,44,.85);border:1px solid var(--line);color:var(--ice)}
-.date-chip i{font-style:normal;color:var(--royal-t)}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+/* hero */
+.hero{position:relative;overflow:hidden;padding-block:34px 70px;background:radial-gradient(48% 46% at 50% 40%,rgba(229,51,42,.22),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px}
+.free-tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--saloon);font-size:15px;letter-spacing:.04em;color:#1a1210;background:var(--gold);border-radius:999px;padding:6px 16px;transform:rotate(-3deg);box-shadow:0 8px 24px rgba(214,171,85,.25)}
+.hero .logo{width:min(420px,78vw);margin-top:10px;filter:drop-shadow(0 0 30px rgba(229,51,42,.35))}
+.hero h1{font-size:clamp(46px,9vw,108px);margin-top:4px}
+.hero h1 em{font-style:normal;color:var(--red);text-shadow:0 0 28px rgba(229,51,42,.55)}
+.hero .tagline{max-width:36em;color:var(--muted);font-size:clamp(17px,2.4vw,20px);margin:0}
+.hero .tagline b{color:var(--cream)}
+.date-chip{font-family:var(--saloon);color:var(--gold);font-size:15px;letter-spacing:.04em}
+.date-chip b{color:var(--cream);font-family:var(--display);font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:6px}
+.deco{position:absolute;z-index:1;pointer-events:none}
+.deco.b1{width:130px;left:5%;top:56%;transform:rotate(-18deg);animation:bob 7s ease-in-out infinite}
+.deco.b2{width:80px;right:9%;top:10%;animation:bob 6s ease-in-out infinite reverse}
+.deco.c1{width:112px;right:7%;top:50%;transform:rotate(16deg);animation:bob 8s ease-in-out infinite}
+@keyframes bob{50%{translate:0 -14px}}
 
-.countdown{display:flex;gap:10px;margin-top:34px}
-.cd{min-width:74px;padding:12px 8px 9px;border-radius:14px;background:rgba(9,32,44,.85);border:1px solid var(--line)}
-.cd b{display:block;font-size:1.9rem;line-height:1;font-weight:900;color:var(--white);font-variant-numeric:tabular-nums}
-.cd small{font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.hero-deer{position:absolute;right:0;top:170px;width:min(250px,22vw);filter:drop-shadow(0 12px 18px rgba(0,0,0,.45));animation:leap 4.5s ease-in-out infinite;z-index:3}
-@keyframes leap{0%,100%{transform:translate(0,0) rotate(-4deg)}50%{transform:translate(-14px,-16px) rotate(2deg)}}
-.perks-head{display:flex;align-items:center;justify-content:space-between;gap:20px}
-.nine{width:min(200px,26vw);transform:rotate(8deg);filter:drop-shadow(5px 6px 0 rgba(0,0,0,.55))}
-.join-deer{width:190px;margin:0 0 8px -6px;transform:scaleX(-1) rotate(4deg);filter:drop-shadow(0 10px 14px rgba(0,0,0,.4))}
-.cd-label{margin-top:10px;font-size:.78rem;color:var(--muted);font-weight:700}
+/* countdown: four playing cards */
+.countdown{display:flex;gap:12px;margin-top:24px}
+.cd{position:relative;width:78px;aspect-ratio:5/6.6;background:var(--cream);color:#1a1210;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 14px 30px rgba(0,0,0,.55),inset 0 0 0 4px var(--cream),inset 0 0 0 5px rgba(168,31,24,.35)}
+.cd:nth-child(odd){transform:rotate(-3deg)}.cd:nth-child(even){transform:rotate(2.5deg)}
+.cd::before{content:attr(data-suit);position:absolute;top:6px;left:8px;font-size:12px;color:var(--red);line-height:1}
+.cd.k::before{color:#1a1210}
+.cd b{font-stretch:80%;font-weight:900;font-size:34px;line-height:1;color:var(--red);font-variant-numeric:tabular-nums}
+.cd.k b{color:#1a1210}
+.cd small{font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-top:4px}
+.cd-label{font-family:var(--saloon);color:var(--gold);font-size:14px;margin-top:6px}
 
-/* snow */
-.snow{position:absolute;inset:0;pointer-events:none;z-index:1}
-.flake{position:absolute;top:-20px;color:#fff;opacity:.7;animation:fall linear infinite}
+/* red band */
+.band{background:var(--red);position:relative}
+.band .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding-block:24px}
+.band b{font-stretch:95%;font-weight:900;text-transform:uppercase;font-size:clamp(20px,3.2vw,40px);line-height:1}
+.band b:last-child{text-align:right}
+.band .venue img{width:clamp(150px,18vw,230px)}
+.band .ball{width:clamp(90px,12vw,140px);margin-block:-56px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.45))}
 
-/* ---------- ticker ---------- */
-.ticker{background:var(--royal);color:#fff;border-block:3px solid var(--outline);overflow:hidden;transform:rotate(-1.5deg);margin:-14px -10px 0;position:relative;z-index:5}
-.ticker-track{display:flex;width:max-content;animation:scroll 28s linear infinite}
-.ticker span{padding:12px 0;font-weight:900;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;font-size:1rem}
-.ticker span:after{content:"✦";margin:0 18px}
+/* sections */
+section{padding-block:96px}
+h2{font-size:clamp(40px,6vw,76px)}
+h2 em{font-style:normal;color:var(--red)}
+.intro{max-width:38em;color:var(--muted);font-size:17px;margin:18px 0 0}
+.intro b{color:var(--cream)}
 
-/* ---------- sections ---------- */
-section{padding:84px 0}
-.eyebrow{font-size:.76rem;font-weight:900;letter-spacing:.17em;text-transform:uppercase;color:var(--ice)}
-h2{font-size:clamp(2.2rem,6vw,4.4rem);line-height:.95;letter-spacing:-.05em;margin:10px 0 14px;text-transform:uppercase;font-weight:900}
-h2 em{font-style:normal;color:var(--royal-t)}
-.intro{max-width:640px;color:#bfd6dd;font-size:1.05rem;margin:0}
-
-/* ---------- perks ---------- */
-.perks{background:radial-gradient(circle at 15% 20%,rgba(47,169,184,.16),transparent 35%),#04141c;padding-top:100px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
-.perk{--rot:0deg;position:relative;background:var(--frost);color:var(--navy);border:2.5px solid var(--outline);border-radius:20px;padding:20px 20px 16px;box-shadow:6px 6px 0 var(--outline);transform:rotate(var(--rot));transition:transform .2s,box-shadow .2s,opacity .2s;display:flex;flex-direction:column}
-.perk:nth-child(4n+1){--rot:-1.4deg}.perk:nth-child(4n+2){--rot:1deg}.perk:nth-child(4n+3){--rot:-.6deg}.perk:nth-child(4n){--rot:1.5deg}
-.perk:hover{transform:rotate(0) translateY(-4px) scale(1.02);box-shadow:9px 9px 0 var(--outline)}
-.perk.hidden{display:none}
-.subhead{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:40px 0 22px}
-.subhead h3{margin:0;font-size:clamp(1.3rem,3vw,1.8rem);font-weight:900;text-transform:uppercase;letter-spacing:-.03em}
-.tag-all,.tag-pack{font-weight:900;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px;border:2px solid var(--outline);color:var(--outline);box-shadow:3px 3px 0 var(--outline);transform:rotate(-2deg)}
-.tag-all{background:var(--royal);color:#fff}.tag-pack{background:#ffc2dc}
-.perk.everyone{background:linear-gradient(140deg,#eef0ff,#e3f5f7)}
-.perk.cta-card{background:var(--royal);color:#fff;justify-content:center;align-items:flex-start}
-.perk.cta-card h3{font-size:1.7rem}
-.perk.cta-card p{color:#e6e9ff}
-.perk.cta-card .btn{background:#fff;color:var(--royal);box-shadow:3px 3px 0 var(--outline)}
-.perk-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-.emoji{font-size:2.3rem;line-height:1;width:58px;height:58px;display:grid;place-items:center;border-radius:16px;background:var(--white);border:2px solid var(--outline)}
-.num{font-weight:900;font-size:.8rem;color:#5f7a85}
-.grp{display:inline-block;margin-top:14px;font-size:.66rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;padding:4px 9px;border-radius:999px;border:1.5px solid var(--outline);align-self:flex-start}
-.g-first{background:#93c3df}.g-save{background:var(--royal-s)}.g-exp{background:#c9b8ff}.g-comm{background:#ffc2dc}
-.perk h3{margin:10px 0 6px;font-size:1.32rem;line-height:1.1;font-weight:900;letter-spacing:-.02em;text-transform:uppercase}
-.perk p{margin:0;color:#2b4a55;font-weight:500;font-size:.95rem}
-.perk.hero-perk{background:linear-gradient(140deg,#f6fff0,#e3f5f7)}
-.perk .badge-new{position:absolute;top:-14px;right:16px;background:var(--royal-s);border:2px solid var(--outline);border-radius:999px;padding:3px 10px;font-size:.66rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;transform:rotate(6deg)}
-
-/* ---------- surprise discount ---------- */
+/* perks */
+.perks-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.perks-head .signs{display:flex;gap:0;flex:none}
+.perks-head .signs img{width:150px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.6))}
+.perks-head .signs img:first-child{transform:rotate(-8deg)}
+.perks-head .signs img:last-child{transform:rotate(7deg);margin-left:-18px;width:120px}
+.subhead{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:46px 0 22px}
+.subhead h3{font-size:clamp(22px,3vw,30px);letter-spacing:-.02em}
+.tag-plus{font-family:var(--saloon);font-size:13px;background:var(--red);color:var(--cream);border-radius:8px;padding:4px 10px;transform:rotate(-2deg)}
 .surprise{display:grid;grid-template-columns:2fr 1fr;gap:22px;align-items:stretch}
-.ticket{display:grid;grid-template-columns:150px 1fr;background:#fff;color:var(--navy);border:2.5px solid var(--outline);border-radius:22px;box-shadow:7px 7px 0 var(--outline);transform:rotate(-1deg);overflow:hidden;transition:transform .2s,box-shadow .2s}
-.ticket:hover{transform:rotate(0) translateY(-4px);box-shadow:10px 10px 0 var(--outline)}
-.ticket-stub{display:grid;place-items:center;border-right:2.5px dashed var(--outline);font-size:4rem;font-weight:900;color:var(--royal);position:relative}
-.ticket-stub:before,.ticket-stub:after{content:"";position:absolute;right:-12px;width:22px;height:22px;border-radius:50%;background:#04141c;border:2.5px solid var(--outline)}
-.ticket-stub:before{top:-13px}.ticket-stub:after{bottom:-13px}
-.ticket-body{background:var(--royal);color:#fff;padding:26px 28px;display:flex;flex-direction:column;justify-content:center}
-.ticket-body small{font-size:.72rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--royal-s)}
-.ticket-body h3{margin:8px 0 8px;font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1;font-weight:900;text-transform:uppercase;letter-spacing:-.03em}
-.ticket-body p{margin:0;color:#e6e9ff;font-weight:600}
-.surprise .perk.cta-card{transform:rotate(1.2deg)}
-.brands{list-style:none;margin:6px 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.brands li{background:rgba(255,255,255,.12);border:1.5px solid rgba(205,210,255,.55);border-radius:999px;padding:5px 12px;font-weight:800;font-size:.82rem;letter-spacing:.02em;white-space:nowrap}
-@media(max-width:860px){.surprise{grid-template-columns:1fr}}
-@media(max-width:600px){.ticket{grid-template-columns:84px 1fr}.ticket-stub{font-size:2.6rem}.ticket-body{padding:20px 18px}}
-/* ---------- how it works ---------- */
-.how-it{background:linear-gradient(150deg,#0a2f3f,#05202a 54%,#03131a);border-block:1px solid var(--line)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px;counter-reset:s}
-.step{padding:26px;border-radius:18px;background:rgba(9,32,44,.85);border:1px solid var(--line);position:relative}
-.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--royal);color:#fff;font-weight:900;font-size:1.3rem;border:2px solid var(--outline);box-shadow:3px 3px 0 var(--outline);margin-bottom:16px}
-.step h3{margin:0 0 6px;font-size:1.2rem;text-transform:uppercase;font-weight:900}
-.step p{margin:0;color:#bfd6dd}
 
-/* ---------- form ---------- */
-.join{background:radial-gradient(circle at 80% 10%,rgba(36,48,180,.28),transparent 30%),radial-gradient(circle at 10% 60%,rgba(47,169,184,.2),transparent 40%),#04141c}
+/* the voucher: a face-down card + red felt */
+.voucher{display:grid;grid-template-columns:190px 1fr;background:var(--table);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.facedown{display:grid;place-items:center;padding:26px 18px;background:radial-gradient(circle at 50% 40%,rgba(229,51,42,.25),transparent 70%);border-right:2px dashed var(--line)}
+.back{width:120px;aspect-ratio:5/7;border-radius:12px;background:var(--red-deep);border:5px solid var(--cream);box-shadow:0 18px 36px rgba(0,0,0,.6);transform:rotate(-7deg);display:grid;place-items:center;position:relative;overflow:hidden;transition:transform .3s}
+.back::before{content:"";position:absolute;inset:6px;border-radius:6px;border:1.5px solid rgba(246,234,208,.55);background:repeating-linear-gradient(45deg,rgba(246,234,208,.12) 0 6px,transparent 6px 12px)}
+.back span{position:relative;font-family:var(--saloon);font-size:54px;color:var(--cream);line-height:1;text-shadow:0 2px 0 rgba(0,0,0,.4)}
+.voucher:hover .back{transform:rotate(0) translateY(-6px)}
+.v-body{padding:30px 32px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.v-body small{font-family:var(--saloon);color:var(--gold);font-size:14px;letter-spacing:.04em}
+.v-body h3{font-size:clamp(28px,3.6vw,42px)}
+.v-body h3 em{font-style:normal;color:var(--red)}
+.v-body p{margin:0;color:var(--muted)}
+.suits{display:flex;gap:10px;font-size:20px;margin-top:4px}
+.suits span:nth-child(odd){color:var(--red)}
+
+.cta-card{position:relative;background:var(--cream);color:#1a1210;border-radius:18px;padding:26px 24px;display:flex;flex-direction:column;justify-content:center;gap:10px;transform:rotate(1.5deg);box-shadow:0 18px 40px rgba(0,0,0,.5),inset 0 0 0 6px var(--cream),inset 0 0 0 7px rgba(168,31,24,.35);transition:transform .2s}
+.cta-card:hover{transform:rotate(0) translateY(-6px)}
+.cta-card .idx{position:absolute;font-family:var(--saloon);color:var(--red);font-size:20px;line-height:1}
+.cta-card .tl{top:16px;left:18px}.cta-card .br{bottom:16px;right:18px;transform:rotate(180deg)}
+.cta-card h3{font-size:30px;margin-top:14px}
+.cta-card p{margin:0;color:#4a3a30;font-weight:500}
+.cta-card .btn{align-self:flex-start;margin-top:6px}
+
+/* voucher explainer */
+.pins{position:relative}
+.pin{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:var(--cream);font-weight:900;font-size:17px;line-height:1;box-shadow:0 0 0 3px var(--cream),0 6px 14px rgba(0,0,0,.45);flex:none}
+.pin.gold{background:var(--gold);color:#1a1210}
+.pin.dark{background:#1a1210}
+.pins .pin{position:absolute;translate:-50% -50%;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 3px var(--cream),0 0 0 10px rgba(229,51,42,.25),0 6px 14px rgba(0,0,0,.45)}}
+.key{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.key li{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:14px;background:var(--table);border:1px solid var(--line);color:var(--muted);font-size:14.5px;line-height:1.45}
+.key b{display:block;color:var(--cream);font-stretch:90%;font-weight:900;text-transform:uppercase;font-size:16px;margin-bottom:2px}
+
+.vx-pic{margin:0 auto;max-width:900px;width:100%}
+.key.three{grid-template-columns:repeat(3,1fr)}
+.win{max-width:900px;margin:30px auto 0;padding:20px 24px;border-radius:16px;border:1px solid var(--gold);background:linear-gradient(90deg,rgba(214,171,85,.12),transparent);font-size:18px;color:var(--muted)}
+.win b{color:var(--cream)}
+.win b:first-child{color:var(--gold)}
+.vx-pic img{width:100%;height:auto;border-radius:10px;box-shadow:0 30px 70px rgba(0,0,0,.65);display:block}
+
+.vx-pic figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:18px;color:var(--muted);font-size:15px}
+.vx-pic figcaption b{color:var(--cream)}
+.vx-q{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.q{display:flex;flex-direction:column;gap:12px;padding:20px;border-radius:18px;background:var(--table);border:1px solid var(--line)}
+.qn{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--red);color:var(--cream);font-weight:900;font-size:20px;box-shadow:0 0 0 4px rgba(229,51,42,.18)}
+.qn.k{background:#1d1714;box-shadow:0 0 0 1px var(--line)}
+.q b{display:block;font-stretch:90%;font-weight:900;text-transform:uppercase;font-size:19px;letter-spacing:-.01em;margin-bottom:4px}
+.q p{margin:0;color:var(--muted);font-size:15px}
+.q p strong{color:var(--cream)}
+.vx-flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin-top:28px}
+.vx-flow span{font-weight:800;font-size:14px;letter-spacing:.04em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1px solid var(--gold);color:var(--cream)}
+.vx-flow i{font-style:normal;color:var(--gold);font-weight:900}
+
+/* the loka haul: voucher + sticker card */
+.haul{background:radial-gradient(60% 50% at 70% 40%,rgba(214,171,85,.10),transparent 70%)}
+.haul-grid{display:flex;flex-direction:column;gap:40px;margin-top:44px}
+.vbox{max-width:880px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.vtabs{display:flex;gap:8px;justify-content:center}
+.vtabs button{font:inherit;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:9px 18px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);cursor:pointer}
+.vtabs button[aria-selected="true"]{background:var(--gold);color:#1a1210}
+.vflip{all:unset;cursor:pointer;display:block;perspective:1600px;width:100%}
+.vflip:focus-visible{outline:3px solid var(--gold);outline-offset:6px;border-radius:6px}
+.vinner{display:grid;transition:transform .7s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
+.vinner img{grid-area:1/1;width:100%;height:auto;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4px;box-shadow:0 30px 70px rgba(0,0,0,.65)}
+.vinner .vb{transform:rotateY(180deg)}
+.vbox.flipped .vinner{transform:rotateY(180deg)}
+.vhint{text-align:center;color:var(--muted);font-size:13px;margin:0}
+.vcap{display:grid;grid-template-columns:1fr 1fr;gap:14px;color:var(--muted);font-size:15px}
+.vcap span{padding:12px 14px;border-left:3px solid var(--red);background:var(--table);border-radius:0 10px 10px 0}
+.vcap b{color:var(--cream)}
+.vcap.b,.vbox.flipped .vcap.f{display:none}
+.vbox.flipped .vcap.b{display:grid}
+.haul .rules{display:grid;grid-template-columns:1fr 1fr}
+.ticket{display:grid;grid-template-columns:150px 1fr;background:var(--cream);color:#1a1210;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.6);transform:rotate(-1.5deg);position:relative}
+.ticket .coupon{position:relative;padding:20px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;border-right:3px dashed rgba(26,18,16,.35)}
+.ticket .coupon .mini{width:62px;aspect-ratio:5/7;border-radius:8px;background:var(--red-deep);border:3px solid var(--cream);outline:1.5px solid rgba(168,31,24,.45);display:grid;place-items:center;font-family:var(--saloon);color:var(--cream);font-size:30px;transform:rotate(-6deg);box-shadow:0 8px 16px rgba(0,0,0,.25);flex:none}
+.ticket .coupon b{font-stretch:85%;font-weight:900;text-transform:uppercase;font-size:15px;line-height:1.05}
+.ticket .coupon small{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6b5546}
+.ticket .tear{position:absolute;right:-13px;top:50%;translate:0 -50%;writing-mode:vertical-rl;font-size:9.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:var(--cream);color:var(--red-deep);padding:6px 1px}
+.ticket .card{padding:20px 22px 18px 30px}
+.ticket .card-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:12px}
+.ticket .card-top b{font-family:var(--saloon);font-size:20px;color:var(--red-deep);font-weight:400}
+.ticket .card-top span{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#6b5546}
+.spots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.spot{display:flex;flex-direction:column;align-items:center;gap:5px}
+.spot i{width:100%;max-width:66px;aspect-ratio:1;border-radius:50%;border:2.5px dashed rgba(26,18,16,.35);display:grid;place-items:center;font-style:normal;font-size:22px;color:rgba(26,18,16,.25)}
+.spot.on i{border:0;background:var(--red);color:var(--cream);box-shadow:inset 0 0 0 3px var(--cream),0 0 0 2px var(--red),0 6px 12px rgba(0,0,0,.2);transform:rotate(-8deg)}
+.spot.on.k i{background:#1a1210;box-shadow:inset 0 0 0 3px var(--cream),0 0 0 2px #1a1210,0 6px 12px rgba(0,0,0,.2)}
+.spot.on.g i{background:var(--gold);color:#1a1210;box-shadow:inset 0 0 0 3px var(--cream),0 0 0 2px var(--gold),0 6px 12px rgba(0,0,0,.2)}
+.spot small{font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#6b5546;text-align:center}
+.spot.fb small,.spot.sp small{color:var(--red-deep)}
+.ticket .card-foot{margin-top:12px;font-size:11.5px;font-weight:700;color:#6b5546;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.ticket-cap{display:flex;justify-content:space-between;gap:12px;margin-top:20px;color:var(--muted);font-size:14px;font-weight:600}
+.ticket-cap span::before{content:"✂ ";color:var(--gold)}
+.rules{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px;counter-reset:r}
+.rules li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:16px 18px;border-radius:16px;background:var(--table);border:1px solid var(--line)}
+.rules li::before{counter-increment:r;content:counter(r);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--red);color:var(--cream);font-weight:900;font-size:20px;box-shadow:0 0 0 4px rgba(229,51,42,.18)}
+.rules li:nth-child(even)::before{background:#1d1714;box-shadow:0 0 0 1px var(--line)}
+.rules b{display:block;font-stretch:90%;font-weight:900;text-transform:uppercase;font-size:18px;letter-spacing:-.01em;margin-bottom:2px}
+.rules p{margin:0;color:var(--muted);font-size:15px}
+.rules p strong{color:var(--cream)}
+.mix{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.mix span{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--cream)}
+.mix span em{font-style:normal;color:var(--red)}
+.note{margin-top:28px;padding:16px 18px;border-radius:14px;border:1px dashed var(--gold);color:var(--muted);font-size:15px}
+.note b{color:var(--gold)}
+
+/* how it works */
+.how{background:linear-gradient(180deg,transparent,rgba(229,51,42,.07) 30%,transparent);border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.step{padding:26px;border-radius:18px;background:var(--table);border:1px solid var(--line)}
+.step .suit{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--red);color:var(--cream);font-size:22px;margin-bottom:16px;box-shadow:0 0 0 4px rgba(229,51,42,.18)}
+.step:nth-child(2) .suit{background:#1d1714;color:var(--cream);box-shadow:0 0 0 1px var(--line)}
+.step .n{font-family:var(--saloon);color:var(--gold);font-size:14px}
+.step h3{font-size:24px;margin:4px 0 8px;letter-spacing:-.02em}
+.step p{margin:0;color:var(--muted)}
+
+/* join */
 .join-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
 .join-info{position:sticky;top:96px}
-.checklist{list-style:none;padding:0;margin:26px 0}
-.checklist li{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-weight:700;color:#cfdde3}
-.checklist li:before{content:"✦";color:var(--royal-t)}
-.form-card{background:var(--white);border:2.5px solid var(--outline);border-radius:22px;box-shadow:8px 8px 0 var(--outline);overflow:hidden}
-.form-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;background:var(--navy);color:var(--white);border-bottom:2.5px solid var(--outline)}
-.form-head b{font-weight:900;text-transform:uppercase;letter-spacing:.04em}
-.dots{display:flex;gap:6px}.dots i{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--outline);background:var(--royal)}.dots i:nth-child(2){background:var(--ice)}.dots i:nth-child(3){background:#fff}
-.form-card iframe{display:block;width:100%;height:2351px;border:0;background:var(--white)}
-.form-foot{padding:14px 20px;background:var(--frost);color:var(--navy);font-size:.88rem;font-weight:700;border-top:1px solid #9fd8dd}
-.form-foot a{color:#0e7d8c;text-decoration:underline;text-underline-offset:3px}
+.join-card{width:110px;transform:rotate(-10deg);margin:0 0 18px;filter:drop-shadow(0 16px 24px rgba(0,0,0,.6))}
+.checklist{list-style:none;padding:0;margin:26px 0 0}
+.checklist li{display:flex;gap:14px;padding:13px 0;border-top:1px solid var(--line);font-weight:600;color:var(--cream)}
+.checklist li span{flex:none;width:18px;color:var(--red)}
+.checklist li:nth-child(even) span{color:var(--cream)}
+.form-card{background:var(--table);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.form-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px;border-bottom:1px solid var(--line)}
+.form-head b{font-stretch:90%;font-weight:900;text-transform:uppercase;letter-spacing:.04em}
+.form-head .s{display:flex;gap:8px;font-size:16px}.form-head .s i{font-style:normal}.form-head .s i:nth-child(odd){color:var(--red)}
+.form-card .paper{background:var(--cream);margin:14px;border-radius:14px;overflow:hidden}
+.form-card iframe{display:block;width:100%;height:2450px;border:0;background:var(--cream)}
+.form-foot{padding:14px 22px;color:var(--muted);font-size:14px;font-weight:600;border-top:1px solid var(--line)}
+.form-foot a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 
-/* ---------- faq ---------- */
-.faq{background:#03131a}
-.faq-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:56px}
-.faq details{border-top:1px solid var(--line);padding:18px 0}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{font-size:1.08rem;font-weight:900;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";color:var(--royal-t);font-size:1.4rem;line-height:1}
-.faq details[open] summary:after{content:"–"}
-.faq p{color:#b3c9d1;margin:10px 0 0;max-width:640px}
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.faq h2{position:sticky;top:90px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;gap:16px;align-items:center;padding:20px 0;font-weight:800;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary .s{flex:none;width:26px;color:var(--red);font-size:18px}
+summary .s.k{color:var(--cream)}
+summary::after{content:"+";margin-left:auto;color:var(--gold);font-size:24px;font-weight:400;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 22px 42px;color:var(--muted);max-width:40em}
 
-/* ---------- footer ---------- */
-.footer{background:#020e14;padding:34px 0;border-top:1px solid var(--line)}
-.footin{display:flex;justify-content:space-between;align-items:center;gap:20px}
-.footer img{width:110px}
-.footer small{color:#8aa6b2}
+/* footer */
+footer{border-top:1px solid var(--line);padding-block:70px 40px}
+footer .wrap{display:flex;flex-direction:column;gap:28px}
+footer .big{font-size:clamp(44px,9vw,128px)}
+footer .big span{color:var(--red)}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;color:var(--muted);font-size:14px}
+footer .logos{display:flex;align-items:center;gap:16px}
+footer .logos .x{font-family:var(--saloon);color:var(--gold)}
+footer img.l{height:26px;width:auto}
+footer img.m{height:40px;width:auto}
 
-/* sticky mobile CTA */
 .mcta{display:none}
 
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes float{50%{transform:translateY(-8px)}}
-@keyframes scroll{to{transform:translateX(-50%)}}
-@keyframes fall{to{transform:translateY(110vh) rotate(240deg)}}
-@media (prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}}
-
-@media(max-width:860px){
-  .join-grid,.faq-grid{grid-template-columns:1fr;gap:28px}
-  .join-info{position:static}
-  .steps{grid-template-columns:1fr}
+@media(max-width:900px){
+  .surprise,.join-grid,.faq .wrap{grid-template-columns:1fr}
+  .join-info,.faq h2{position:static}
+  .steps{grid-template-columns:1fr 1fr}
+  .vx-q{grid-template-columns:1fr 1fr}
+  .key{grid-template-columns:1fr 1fr}
+  .perks-head .signs{display:none}
 }
-@media(max-width:860px){.hero-deer{position:static;width:150px;margin:-6px 0 4px;order:0}}
-@media(max-width:600px){.nine{width:96px}.join-deer{width:140px}
-  .nav-links .hide-sm{display:none}
-  .nav-logo{width:80px}
-  section{padding:62px 0}
-  .perks{padding-top:80px}
-  .cd{min-width:64px}.cd b{font-size:1.55rem}
-  .grid{grid-template-columns:1fr}
-  .form-card iframe{height:2500px}
-  .footin{flex-direction:column;align-items:flex-start}
-  .mcta{display:flex;position:fixed;left:16px;right:16px;bottom:14px;z-index:40;justify-content:center;transition:opacity .2s,transform .2s}
+@media(max-width:640px){
+  nav ul li:not(:last-child){display:none}
+  .deco.b1,.deco.c1,.deco.b2{display:none}
+  .cd{width:66px}.cd b{font-size:28px}
+  .band .wrap{grid-template-columns:1fr auto}
+  .band .ball{grid-row:1/3;grid-column:2;margin-block:-40px}
+  .band b:last-child{text-align:left}
+  .voucher{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .vcap{grid-template-columns:1fr}
+  .vbox.flipped .vcap.b{grid-template-columns:1fr}
+  .haul .rules{grid-template-columns:1fr}
+  .vx-q{grid-template-columns:1fr}
+  .key{grid-template-columns:1fr}
+  .pins .pin{width:24px;height:24px;font-size:12px;box-shadow:0 0 0 2px var(--cream),0 4px 8px rgba(0,0,0,.45)}
+  .vx-pic figcaption{flex-direction:column;gap:6px}
+  .vx-flow{flex-direction:column}
+  .vx-flow i{transform:rotate(90deg)}
+  .ticket{grid-template-columns:1fr;transform:none}
+  .ticket .coupon{border-right:0;border-bottom:3px dashed rgba(26,18,16,.35);flex-direction:row;justify-content:flex-start;text-align:left;padding:16px 18px}
+  .ticket .tear{right:auto;left:50%;top:auto;bottom:-10px;translate:-50% 0;writing-mode:horizontal-tb;padding:1px 8px}
+  .ticket .card{padding:22px 16px 16px}
+  .ticket-cap{flex-direction:column;gap:4px}
+  .facedown{border-right:0;border-bottom:2px dashed var(--line)}
+  .v-body{padding:24px 22px}
+  section{padding-block:72px}
+  .form-card .paper{margin:8px}
+  .form-card iframe{height:2800px}
+  .mcta{display:flex;position:fixed;left:16px;right:16px;bottom:14px;z-index:40;transition:opacity .2s,transform .2s}
   .mcta.off{opacity:0;transform:translateY(20px);pointer-events:none}
 }
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:640px){.key.three{grid-template-columns:1fr}.win{font-size:16px}.pins .pin{width:18px!important;height:18px!important;font-size:10px!important;box-shadow:0 0 0 1.5px var(--cream),0 2px 5px rgba(0,0,0,.45)!important;animation:none!important}}
 </style>
 </head>
 <body>
 
+<div class="ticker" aria-hidden="true"><div class="run">
+  <span>Free entry</span><span>Surprise brand voucher</span><span>Collect 6 stickers · win GTA 6, a laptop, AirPods</span><span>The Loka Haul</span><span>The odds are in your favor</span><span>Black Friday · Nov 26.27.28</span>
+  <span>Free entry</span><span>Surprise brand voucher</span><span>Collect 6 stickers · win GTA 6, a laptop, AirPods</span><span>The Loka Haul</span><span>The odds are in your favor</span><span>Black Friday · Nov 26.27.28</span>
+</div></div>
 
-<header class="nav">
-  <div class="wrap navin">
-    <a href="https://mylokamania.com/" aria-label="Lokamania 09 home"><img class="nav-logo" src="/assets/frost/logo-small.png" alt="Lokamania 09"></a>
-    <nav class="nav-links">
-      <a class="hide-sm" href="#perks">Perks</a>
-      <a class="hide-sm" href="#how">How it works</a>
-      <a class="hide-sm" href="#faq">FAQ</a>
-      <a class="btn sm" href="#join">Join ❄</a>
-    </nav>
+<nav><div class="wrap">
+  <a class="brand" href="https://mylokamania.com/" aria-label="Lokamania 10 home"><img src="/assets/lm10/logo_line_v2.webp" alt="Lokamania"><img class="nb" src="/assets/lm10/ball_red_v2.webp" alt=""></a>
+  <ul>
+    <li><a href="#voucher">Voucher</a></li>
+    <li><a href="#haul">Stickers</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a class="btn btn-red sm" href="#join">Join ♦</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top">
+  <img class="deco b2" src="/assets/lm10/ball_blue_v2.webp" alt="">
+  <img class="deco b1" src="/assets/lm10/ball_red_v2.webp" alt="">
+  <img class="deco c1" src="/assets/lm10/card_v2.webp" alt="">
+  <div class="wrap">
+    <span class="free-tag">Entry is free · always</span>
+    <img class="logo" src="/assets/lm10/logo_stacked_v2.webp" alt="Lokamania">
+    <h1>The Loka <em>Haul</em></h1>
+    <p class="tagline">Free entry for everyone. <b>Sign up for a surprise brand voucher and a shot at GTA 6, a laptop, AirPods and many more surprises.</b></p>
+    <span class="date-chip">November 26.27.28 <b>·</b> <b>Majarrah, Sheikh Zayed</b></span>
+    <div class="ctas">
+      <a class="btn btn-red" href="#join">Deal me in · Claim your haul</a>
+      <a class="btn btn-ghost" href="#voucher">How it works</a>
+    </div>
+    <div class="countdown" id="countdown" aria-label="Countdown to Lokamania 10">
+      <div class="cd" data-suit="♥"><b id="cd-d">--</b><small>days</small></div>
+      <div class="cd k" data-suit="♠"><b id="cd-h">--</b><small>hrs</small></div>
+      <div class="cd" data-suit="♦"><b id="cd-m">--</b><small>min</small></div>
+      <div class="cd k" data-suit="♣"><b id="cd-s">--</b><small>sec</small></div>
+    </div>
+    <div class="cd-label">until doors open · Black Friday weekend</div>
   </div>
 </header>
 
-<section class="hero" style="padding-top:46px">
-  <div class="snow" id="snow" aria-hidden="true"></div>
-  <div class="wrap hero-in">
-    <span class="chip free-tag">Entry is <b>free</b> · always</span>
-    <img class="hero-logo" src="/assets/frost/logo.png" alt="Lokamania 09">
-    <img class="hero-deer" src="/assets/frost/reindeer.png" alt="" aria-hidden="true">
-    <h1>The Frost List <span>❄</span></h1>
-    <p class="tagline">Doors are open to everyone. <mark>The Frost List gets you the extras.</mark></p>
-    <span class="chip date-chip">6–7 Nov 2026 <i>✦</i> U Venues</span>
-    <div class="hero-actions">
-      <a class="btn" href="#join">Get on the list →</a>
-      <a class="btn ghost" href="#perks">See the perks</a>
-    </div>
-    <div class="countdown" id="countdown" aria-label="Countdown to Lokamania 09">
-      <div class="cd"><b id="cd-d">--</b><small>days</small></div>
-      <div class="cd"><b id="cd-h">--</b><small>hrs</small></div>
-      <div class="cd"><b id="cd-m">--</b><small>min</small></div>
-      <div class="cd"><b id="cd-s">--</b><small>sec</small></div>
-    </div>
-    <div class="cd-label">until doors open · 6–7 Nov</div>
+<div class="band"><div class="wrap">
+  <div class="venue"><img src="/assets/lm10/majarrah.webp" alt="Majarrah"></div>
+  <img class="ball" src="/assets/lm10/ball_red_v2.webp" alt="">
+  <b>November<br>26.27.28</b>
+</div></div>
+
+<section class="perks" id="voucher">
+  <div class="wrap">
+    <div class="subhead" style="margin-top:0"><span class="tag-plus">1</span><p class="eyebrow" style="margin:0">Your voucher</p></div>
+    <h2>A surprise <em>discount.</em></h2>
+    <figure class="vx-pic" style="margin-top:36px">
+      <div class="pins">
+        <img src="/assets/lm10/voucher_front.webp" alt="Front of the Lokamania 10 voucher: a tear-off stub on the left with the brand logo and offer, and the Loka Haul ticket on the right." width="1894" height="756" loading="lazy">
+        <span class="pin" style="left:15.5%;top:30%">1</span>
+        <span class="pin" style="left:15.5%;top:87%">2</span>
+        <span class="pin gold" style="left:29.9%;top:50%">3</span>
+        <span class="pin dark" style="left:91.5%;top:16%">4</span>
+      </div>
+      <ol class="key">
+        <li><span class="pin">1</span><div><b>The brand</b>A surprise. You find out when you pick it up at the Lokamania booth.</div></li>
+        <li><span class="pin">2</span><div><b>The discount</b>EGP 100 or 200 off, or 20% or 30% off, on top of Black Friday prices.</div></li>
+        <li><span class="pin gold">3</span><div><b>Using it</b>Pay at that brand's booth. They tear off the stub and keep it.</div></li>
+        <li><span class="pin dark">4</span><div><b>Keep this part</b>Turn it over: it's your sticker card.</div></li>
+      </ol>
+    </figure>
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true">
-  <div class="ticker-track">
-    <span>Free entry</span><span>Surprise brand discount</span><span>Registrants-only channel</span>
-    <span>Free entry</span><span>Surprise brand discount</span><span>Registrants-only channel</span>
-  </div>
-</div>
-
-<section class="perks" id="perks">
+<section class="haul" id="haul">
   <div class="wrap">
-    <div class="eyebrow">What you unlock</div>
-    <div class="perks-head"><h2>Endless perks.<br><em>Zero cost.</em></h2><img class="nine" src="/assets/frost/nine.png" alt="09"></div>
-    <p class="intro">Every sign-up gets a surprise <b>discount off one of our brands at Lokamania 09</b>, revealed when you come to the Lokamania booth. Plus, join our <b>WhatsApp channel</b> for drops, deals and all the Lokamania updates.</p>
-    <div class="hero-actions" style="justify-content:flex-start;margin-top:18px"><a class="btn sm" href="https://whatsapp.com/channel/0029Vb9Ic9jEquiPJsH7oH0G" target="_blank" rel="noopener">Join the WhatsApp channel 💬</a></div>
-
-    <div class="subhead"><span class="tag-pack">+1 surprise</span><h3>Plus one surprise voucher 👀</h3></div>
-    <div class="surprise" id="grid">
-      <article class="ticket">
-        <div class="ticket-stub" aria-hidden="true">?</div>
-        <div class="ticket-body">
-          <small>Your surprise voucher</small>
-          <h3>A discount off one of these brands at Lokamania 09</h3>
-          <ul class="brands"><li>Linu</li><li>Oudies</li><li>The Free Life</li><li>NUA</li><li>MIKA Cosmetics</li><li>HELIO</li><li>WE WEAR</li><li>Goated</li><li>Getwinn</li><li>Peer</li><li>Dolly</li><li>Pearl</li><li>Rya</li><li>Joviality</li><li>By Menna Mohsen</li><li>Sorella</li><li>Duality</li><li>Salty</li><li>Notish</li><li>Amici</li><li>Huqqabaz</li><li>Elle Salon</li></ul>
-          <p>Which one? That's the surprise. Find out at the Lokamania booth.</p>
-        </div>
-      </article>
-      <article class="perk cta-card"><div class="emoji" aria-hidden="true">❄️</div><h3>Which brand is yours?</h3><p>Sign up in one minute to find out. It's free.</p><a class="btn sm" href="#join">Join the list →</a></article>
-    </div>
-  </div>
-</section>
-
-<section class="how-it" id="how">
-  <div class="wrap">
-    <div class="eyebrow">How it works</div>
-    <h2>Easy as <em>1, 2, 3</em></h2>
-    <div class="steps">
-      <div class="step"><h3>Sign up</h3><p>Fill in the form below. It takes about a minute and it's free.</p></div>
-      <div class="step"><h3>Come to the booth</h3><p>Come to the Lokamania booth at U Venues on 6 or 7 Nov and give us your name and phone number.</p></div>
-      <div class="step"><h3>Reveal your voucher</h3><p>We'll reveal your surprise brand and hand you your physical voucher. Then redeem it at the brand's booth.</p></div>
-    </div>
+    <div class="subhead" style="margin-top:0"><span class="tag-plus">2</span><p class="eyebrow" style="margin:0">Your sticker card</p></div>
+    <h2>Collect 6. <em>Win big.</em></h2>
+    <figure class="vx-pic vback" style="margin-top:36px">
+      <div class="pins">
+        <img src="/assets/lm10/voucher_back.webp" alt="Back of the voucher: six sticker spots, brand 1 to 4, F&amp;B and sponsor." width="2841" height="1134" loading="lazy">
+        <span class="pin" style="left:9.3%;top:34%">1</span>
+        <span class="pin gold" style="left:52%;top:34%">2</span>
+        <span class="pin dark" style="left:65%;top:24%">3</span>
+      </div>
+      <ol class="key three">
+        <li><span class="pin">1</span><div><b>4 brands</b>Buy anything at 4 different brands and get each one's sticker.</div></li>
+        <li><span class="pin gold">2</span><div><b>1 food &amp; drink</b>Buy anything to eat or drink.</div></li>
+        <li><span class="pin dark">3</span><div><b>1 sponsor</b>Buy from our sponsor.</div></li>
+      </ol>
+    </figure>
+    <div class="win"><b>Full card?</b> Hand it in at the Lokamania booth. We draw <b>multiple winners</b> on November 28 for <b>GTA 6, a laptop, AirPods and many more surprises</b>.</div>
   </div>
 </section>
 
 <section class="join" id="join">
   <div class="wrap join-grid">
     <div class="join-info">
-      <img class="join-deer" src="/assets/frost/reindeer.png" alt="" aria-hidden="true">
-      <div class="eyebrow">Join the list</div>
-      <h2>Get your <em>extras</em> ❄</h2>
-      <p class="intro">You don't need the Frost List to get in, because doors are open to everyone. Signing up just means a brand voucher is waiting for you at our booth.</p>
+      <img class="join-card" src="/assets/lm10/card_v2.webp" alt="" aria-hidden="true">
+      <p class="eyebrow">Sign up</p>
+      <h2>Take your <em>seat.</em></h2>
       <ul class="checklist">
-        <li>100% free, no ticket needed</li>
-        <li>A surprise discount off one of our brands</li>
-        <li>Collect it at the Lokamania booth with your name and phone number</li>
-        <li>Use your real phone number, because that's how we find your voucher</li>
+        <li><span>♥</span>Free, takes a minute</li>
+        <li><span>♠</span>Pick up your voucher at the Lokamania booth with your name and phone number</li>
+        <li><span>♦</span>One voucher per person, while they last</li>
       </ul>
+      <div class="ctas" style="justify-content:flex-start;margin-top:22px"><a class="btn btn-ghost sm" href="https://whatsapp.com/channel/0029Vb9Ic9jEquiPJsH7oH0G" target="_blank" rel="noopener">Join the WhatsApp channel 💬</a></div>
     </div>
     <div class="form-card">
-      <div class="form-head"><b>Frost List sign-up</b><div class="dots"><i></i><i></i><i></i></div></div>
-      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSddatG2qkm3q3FV1xcFXaSkL6puxpgaRwbhHeevAcN6IxpsLQ/viewform?embedded=true" title="Frost List sign-up form" loading="lazy">Loading…</iframe>
-      <div class="form-foot">Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSddatG2qkm3q3FV1xcFXaSkL6puxpgaRwbhHeevAcN6IxpsLQ/viewform" target="_blank" rel="noopener">Open it in a new tab →</a></div>
+      <div class="form-head"><b>The Loka Haul sign-up</b><div class="s" aria-hidden="true"><i>♥</i><i>♠</i><i>♦</i><i>♣</i></div></div>
+      <div class="paper"><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdoCDwhO_975H1tPS3I0oTV6SNQI0MnGBCj0XWYLgu8ntWDsA/viewform?embedded=true" title="The Loka Haul sign-up form" loading="lazy">Loading…</iframe></div>
+      <div class="form-foot">Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdoCDwhO_975H1tPS3I0oTV6SNQI0MnGBCj0XWYLgu8ntWDsA/viewform" target="_blank" rel="noopener">Open it in a new tab →</a></div>
     </div>
   </div>
 </section>
 
 <section class="faq" id="faq">
-  <div class="wrap faq-grid">
+  <div class="wrap">
     <div>
-      <div class="eyebrow">Questions</div>
-      <h2>Good to <em>know</em></h2>
+      <p class="eyebrow">Questions</p>
+      <h2>House <em>rules.</em></h2>
     </div>
     <div>
-      <details open><summary>Do I need the Frost List to get in?</summary><p>No. Entry is free and open to everyone at any time on both days. The list never affects getting in; it only adds extras.</p></details>
-      <details><summary>Does it cost anything?</summary><p>No. Signing up is free, and so are the perks.</p></details>
-      <details><summary>Do I get every perk?</summary><p>Each sign-up gets one surprise discount off one of our brands at Lokamania 09, revealed at the Lokamania booth. Everyone can also join our WhatsApp channel. One voucher per person: each email address and phone number can only register once.</p></details>
-      <details><summary>How do I claim my perk?</summary><p>Head to the Lokamania booth on 6 or 7 Nov and give us your name and phone number. We'll reveal your surprise brand and hand you your physical voucher. Then redeem it at the brand's booth. Brands only accept the physical voucher, so make sure you pick it up first.</p></details>
-      <details><summary>Which brand will I get?</summary><p>One of these: Linu, Oudies, The Free Life, NUA, MIKA Cosmetics, HELIO, WE WEAR, Goated, Getwinn, Peer, Dolly, Pearl, Rya, Joviality, By Menna Mohsen, Sorella, Duality, Salty, Notish, Amici, Huqqabaz or Elle Salon. It's picked at random when you sign up and revealed at the Lokamania booth. Vouchers are limited. Once they're all claimed, you can still spin the wheel at our booth for goodies and discounts.</p></details>
+      <details open><summary><span class="s">♥</span>Do I need to sign up to get in?</summary><p>No. Entry is free for everyone, all three days.</p></details>
+      <details><summary><span class="s k">♠</span>Do I need the voucher to get stickers?</summary><p>No. Any purchase earns a sticker.</p></details>
+      <details><summary><span class="s">♦</span>What if vouchers run out?</summary><p>Vouchers are limited, so come early. You can still try your luck at our booth for goodies.</p></details>
     </div>
   </div>
 </section>
 
-<footer class="footer">
-  <div class="wrap footin">
-    <img src="/assets/frost/logo-small.png" alt="Lokamania 09">
-    <small>Lokamania 09 · Winter Edition · 6–7 November 2026 · U Venues</small>
+<footer>
+  <div class="wrap">
+    <h2 class="big">The odds are <span>in your favor.</span></h2>
+    <div class="row">
+      <div class="logos"><img class="l" src="/assets/lm10/logo_line_v2.webp" alt="Lokamania"><span class="x">at</span><img class="m" src="/assets/lm10/majarrah.webp" alt="Majarrah"></div>
+      <span>© Lokamania 2026</span>
+    </div>
+    <div class="row"><span>The 10th Edition · Black Friday · November 26.27.28 · Majarrah, Sheikh Zayed</span></div>
   </div>
 </footer>
 
-<a class="btn mcta" id="mcta" href="#join">Join the Frost List ❄</a>
+<a class="btn btn-red mcta" id="mcta" href="#join">Claim your Loka Haul ♦</a>
 
 <script>
-// countdown to 6 Nov 2026, Cairo time (UTC+2 in November)
-const target=new Date("2026-11-06T12:00:00+02:00").getTime();
+// countdown to 26 Nov 2026, Cairo time (UTC+2)
+const target=new Date("2026-11-26T12:00:00+02:00").getTime();
 const pad=n=>String(n).padStart(2,"0");
 function tick(){
   let s=Math.max(0,Math.floor((target-Date.now())/1000));
-  if(s===0){document.getElementById("countdown").style.display="none";document.querySelector(".cd-label").textContent="Doors are open, come through ❄";return}
+  if(s===0){document.getElementById("countdown").style.display="none";document.querySelector(".cd-label").textContent="Doors are open · come through ♦";return}
   document.getElementById("cd-d").textContent=Math.floor(s/86400);
   document.getElementById("cd-h").textContent=pad(Math.floor(s%86400/3600));
   document.getElementById("cd-m").textContent=pad(Math.floor(s%3600/60));
@@ -339,24 +474,14 @@ function tick(){
 }
 tick();setInterval(tick,1000);
 
-// snow
-if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
-  const snow=document.getElementById("snow");
-  for(let i=0;i<26;i++){
-    const f=document.createElement("span");f.className="flake";f.textContent=Math.random()>.5?"❄":"✦";
-    f.style.left=Math.random()*100+"%";f.style.fontSize=(8+Math.random()*14)+"px";
-    f.style.animationDuration=(9+Math.random()*12)+"s";f.style.animationDelay=(-Math.random()*20)+"s";
-    f.style.opacity=.25+Math.random()*.5;snow.appendChild(f);
-  }
-}
-
-// hide the floating mobile button once the form is on screen
+// hide the floating mobile button while the hero buttons or the form are on screen
 const mcta=document.getElementById("mcta");
-const ha=document.querySelector(".hero-actions"),jn=document.getElementById("join");
+const ha=document.querySelector(".hero .ctas"),jn=document.getElementById("join");
 ha.dataset.k="hero";jn.dataset.k="join";
 const seen={hero:true,join:false};
 const io=new IntersectionObserver(es=>{es.forEach(e=>seen[e.target.dataset.k]=e.isIntersecting);mcta.classList.toggle("off",seen.hero||seen.join)},{threshold:0});
 mcta.classList.add("off");io.observe(ha);io.observe(jn);
+
 </script>
 </body>
 </html>
