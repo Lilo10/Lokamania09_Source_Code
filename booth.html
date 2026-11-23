@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lokamania 10 · Booth</title><meta name="robots" content="noindex">
+<style>
+:root{--red:#e3262b;--gold:#e8b44a;--cream:#f6ead0;--ink:#1a1210;--green:#1f9d55;--yellow:#f2b705}
+*{box-sizing:border-box}
+body{margin:0;background:#111;color:var(--cream);font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:20px}
+header{display:flex;align-items:center;gap:18px;padding:12px 22px;background:var(--red);font-weight:800}
+header .t{font-size:22px;letter-spacing:.02em}
+header .s{margin-left:auto;font-size:16px;font-weight:600;display:flex;gap:18px}
+header .lap{background:rgba(0,0,0,.25);padding:4px 10px;border-radius:8px;cursor:pointer}
+#offline{display:none;background:#000;color:#fff;border:4px solid var(--yellow);padding:14px 22px;font-weight:800;font-size:22px}
+nav{display:flex;gap:10px;padding:16px 22px 0}
+nav button{font:inherit;font-weight:800;border:0;border-radius:14px 14px 0 0;padding:16px 26px;background:#2a2320;color:#bfb3a0;cursor:pointer}
+nav button.big{font-size:24px;padding:20px 34px}
+nav button.on{background:var(--cream);color:var(--ink)}
+nav .sp{flex:1}
+main{background:var(--cream);color:var(--ink);margin:0 22px 22px;border-radius:0 14px 14px 14px;padding:34px;min-height:70vh}
+.tab{display:none}.tab.on{display:block}
+h1{margin:0 0 6px;font-size:34px}
+.hint{color:#6b5546;margin:0 0 24px;font-size:18px}
+label{display:block;font-weight:800;font-size:22px;margin:22px 0 10px}
+label .n{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--cream);margin-right:10px}
+input,textarea{font:inherit;font-size:34px;font-weight:700;padding:16px 20px;border:4px solid #c9b99a;border-radius:14px;width:100%;max-width:560px;background:#fff;color:var(--ink)}
+textarea{font-size:18px;font-weight:500;max-width:100%;height:240px}
+input:focus,textarea:focus{outline:none;border-color:var(--ink)}
+.row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.btn{font:inherit;font-weight:800;font-size:24px;border:0;border-radius:14px;padding:18px 30px;cursor:pointer;background:var(--ink);color:#fff}
+.btn.green{background:var(--green)}.btn.red{background:var(--red)}.btn.grey{background:#8a7d6b}
+.msg{display:none;margin-top:26px;border-radius:16px;padding:24px 28px;font-size:30px;font-weight:900;line-height:1.2}
+.msg small{display:block;font-size:20px;font-weight:600;margin-top:10px;line-height:1.4}
+.msg.green{display:block;background:var(--green);color:#fff}
+.msg.red{display:block;background:var(--red);color:#fff}
+.msg.yellow{display:block;background:var(--yellow);color:var(--ink)}
+.step{display:none}.step.on{display:block}
+table{border-collapse:collapse;width:100%;font-size:17px;margin-top:16px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #d8c9aa}
+th{font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:#6b5546}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+a.dl{display:inline-block;margin:6px 12px 6px 0;font-weight:800;color:var(--red)}
+.small{font-size:16px;color:#6b5546}
+.login{position:fixed;inset:0;background:#111;display:none;place-items:center;z-index:50}
+.login.on{display:grid}
+.login form{background:var(--cream);color:var(--ink);border-radius:18px;padding:40px;width:min(520px,92vw);text-align:center}
+.login h1{margin-bottom:10px}.login input{max-width:100%;margin:18px 0;text-align:center}
+.login .err{color:var(--red);font-weight:800;min-height:28px}
+td .u{font:inherit;font-size:14px;font-weight:800;border:2px solid var(--red);color:var(--red);background:none;border-radius:8px;padding:4px 10px;cursor:pointer}
+</style></head><body>
+<div class="login" id="login"><form id="lf"><h1>♦ Lokamania 10 booth</h1><p class="hint">Type the booth password.</p>
+<input type="password" id="lp" autocomplete="current-password" placeholder="Password"><div class="err" id="le"></div>
+<button class="btn" style="width:100%">Sign in</button></form></div>
+<header><span class="t">♦ LOKAMANIA 10 · BOOTH</span>
+  <div class="s"><span id="st">…</span><span class="lap" id="lap" title="Change laptop name"></span></div></header>
+<div id="offline">⚠ NO INTERNET. Write on the PAPER SHEET (voucher number, name, phone) until this message disappears.</div>
+<nav>
+  <button class="big on" data-t="give">🎟️ GIVE VOUCHER</button>
+  <button class="big" data-t="card">🎁 RECEIVE CARD</button>
+  <span class="sp"></span>
+  <button data-t="raffle">Raffle</button>
+  <button data-t="find">Search</button>
+  <button data-t="setup">Setup</button>
+</nav>
+<main>
+<!-- GIVE VOUCHER -->
+<section class="tab on" id="t-give">
+  <div class="step on" id="g1">
+    <h1>Give a voucher</h1>
+    <label><span class="n">1</span>Type their phone number, then press Enter</label>
+    <input id="g-phone" inputmode="tel" autocomplete="off" placeholder="01xxxxxxxxx">
+  </div>
+  <div class="step" id="g-name">
+    <label><span class="n">+</span>Type their full name, then press Enter</label>
+    <input id="g-nm" autocomplete="off" placeholder="Full name">
+  </div>
+  <div class="step" id="g2">
+    <label><span class="n">2</span>Take ANY voucher from the box. Type its number, then press Enter</label>
+    <input id="g-num" inputmode="numeric" autocomplete="off" placeholder="0000">
+  </div>
+  <div class="msg" id="g-msg"></div>
+  <div class="row" style="margin-top:22px"><button class="btn grey" id="g-reset">Next person ↺</button></div>
+</section>
+
+<!-- RECEIVE CARD -->
+<section class="tab" id="t-card">
+  <h1>Receive a full card</h1>
+  <label><span class="n">1</span>Type the number on the card, then press Enter</label>
+  <input id="c-num" inputmode="numeric" autocomplete="off" placeholder="0000">
+  <div class="msg" id="c-msg"></div>
+  <div class="step" id="c2">
+    <label><span class="n">2</span>Count the stickers: 4 different brands · 1 F&amp;B · 1 sponsor</label>
+    <div class="row">
+      <button class="btn green" id="c-yes">✔ All 6 there: ENTER IN RAFFLE</button>
+      <button class="btn red" id="c-no">✖ Missing stickers</button>
+    </div>
+  </div>
+  <div class="row" style="margin-top:22px"><button class="btn grey" id="c-reset">Next person ↺</button></div>
+</section>
+
+<!-- RAFFLE -->
+<section class="tab" id="t-raffle">
+  <h1>Raffle draw</h1>
+  <p class="hint">Pull a card from the box. Type the prize, then the card number, and press Enter.</p>
+  <label>Prize</label><input id="r-prize" autocomplete="off" placeholder="e.g. AirPods" style="font-size:26px">
+  <label>Card number</label><input id="r-num" inputmode="numeric" autocomplete="off" placeholder="0000">
+  <div class="msg" id="r-msg"></div>
+  <p class="small" style="margin-top:20px"><a class="dl" href="#" data-dl="winners">⬇ Download winners list</a></p>
+</section>
+
+<!-- SEARCH -->
+<section class="tab" id="t-find">
+  <h1>Search</h1>
+  <p class="hint">Type a voucher number, a phone number or a name. Typed something wrong? Use <b>Undo</b> (asks for the password).</p>
+  <input id="f-q" autocomplete="off" placeholder="0101 or 01xxxxxxxxx or Laila">
+  <table id="f-res"></table>
+</section>
+
+<!-- SETUP -->
+<section class="tab" id="t-setup">
+  <div class="cols">
+    <div>
+      <h1>Brands and number ranges</h1>
+      <p class="hint">One brand per line: <b>Brand, first number, last number</b>. You can paste straight from a spreadsheet. Saving asks for the password.</p>
+      <textarea id="s-brands" placeholder="Oudies, 1, 300&#10;Brand B, 301, 450"></textarea>
+      <div class="row" style="margin-top:12px"><button class="btn" id="s-save">Save brands</button></div>
+      <div class="msg" id="s-msg"></div>
+      <table id="s-table"></table>
+    </div>
+    <div>
+      <h1>Sign-ups from the Google Sheet</h1>
+      <p class="hint" id="sh-state">Checking…</p>
+      <div class="row"><button class="btn" id="sh-now">Check for new sign-ups now</button></div>
+      <div class="msg" id="sh-msg"></div>
+      <h1 style="margin-top:40px">Import sign-ups by hand (backup)</h1>
+      <p class="hint">Only if the automatic reading above shows a problem: open the response sheet → File → Download → CSV, then pick that file here. Nobody is added twice.</p>
+      <input type="file" id="s-file" accept=".csv,text/csv" style="font-size:18px">
+      <div class="msg" id="i-msg"></div>
+      <h1 style="margin-top:40px">Downloads</h1>
+      <a class="dl" href="#" data-dl="vouchers">⬇ Who has which voucher</a><br>
+      <a class="dl" href="#" data-dl="entries">⬇ Raffle entries</a><br>
+      <a class="dl" href="#" data-dl="signups">⬇ Sign-up list</a><br>
+      <a class="dl" href="#" data-dl="winners">⬇ Winners</a>
+      <p class="small">The website also saves a backup copy every 5 minutes. Download "Who has which voucher" about once an hour as an extra copy.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+let laptop=null; try{laptop=localStorage.getItem("laptop")}catch(e){}
+function askLaptop(){const n=prompt("Name this laptop (e.g. Laptop 1)",laptop||"Laptop 1");if(n){laptop=n.trim();try{localStorage.setItem("laptop",laptop)}catch(e){}}$("lap").textContent="💻 "+(laptop||"?")}
+$("lap").textContent="💻 "+(laptop||"?");
+$("lap").onclick=askLaptop;
+
+let token=null;try{token=sessionStorage.getItem("bt")||localStorage.getItem("bt")}catch(e){}
+function needLogin(){$("login").classList.add("on");$("lp").value="";$("lp").focus()}
+$("lf").onsubmit=async e=>{e.preventDefault();$("le").textContent="";try{const r=await (await fetch("/booth/api/login",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({password:$("lp").value})})).json();if(r.ok){token=r.token;try{localStorage.setItem("bt",token)}catch(e){}$("login").classList.remove("on");if(!laptop)askLaptop();stats();const f=document.querySelector(".tab.on input");if(f)f.focus()}else $("le").textContent=r.error}catch(err){$("le").textContent="No internet. Check the hotspot."}};
+async function post(a,d){d.laptop=laptop;const r=await fetch("/booth/api/"+a,{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token},body:JSON.stringify(d)});if(r.status===401){needLogin();throw new Error("login")}return r.json()}
+function show(el,r){el.className="msg "+r.color;el.innerHTML=esc(r.msg)+(r.small?"<small>"+esc(r.small)+"</small>":"")}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function onEnter(el,fn){el.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fn()}})}
+let busy=false; async function once(fn){if(busy)return;busy=true;try{await fn()}catch(e){if(e.message!=="login")alert("No internet. Use the paper sheet, and try again when the internet is back.")}finally{busy=false}}
+
+// tabs
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("on",x===b));document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on",t.id==="t-"+b.dataset.t));if(b.dataset.t==="setup")loadSetup();const f=document.querySelector(".tab.on input");if(f)f.focus()});
+
+// GIVE
+let gPhone=null, gTimer=null;
+function gReset(){clearTimeout(gTimer);gPhone=null;["g-phone","g-nm","g-num"].forEach(i=>{$(i).value="";$(i).disabled=false});$("g-name").classList.remove("on");$("g2").classList.remove("on");$("g-msg").className="msg";$("g-phone").focus()}
+$("g-reset").onclick=gReset;
+onEnter($("g-phone"),()=>once(async()=>{const r=await post("check_phone",{phone:$("g-phone").value});show($("g-msg"),r);$("g-name").classList.toggle("on",r.next==="addname");$("g2").classList.toggle("on",r.next==="voucher");if(r.phone)gPhone=r.phone;if(r.next){$("g-phone").disabled=true;(r.next==="addname"?$("g-nm"):$("g-num")).focus()}}));
+onEnter($("g-nm"),()=>once(async()=>{const r=await post("add_signup",{phone:gPhone,name:$("g-nm").value});show($("g-msg"),r);if(r.next==="voucher"){$("g-nm").disabled=true;$("g-name").classList.remove("on");$("g2").classList.add("on");$("g-num").focus()}}));
+onEnter($("g-num"),()=>once(async()=>{const r=await post("give_voucher",{phone:gPhone,number:$("g-num").value});show($("g-msg"),r);if(r.done){$("g-num").disabled=true;stats();gTimer=setTimeout(gReset,7000)}else{$("g-num").select()}}));
+
+// CARD
+let cNum=null,cTimer=null;
+function cReset(){clearTimeout(cTimer);cNum=null;$("c-num").value="";$("c-num").disabled=false;$("c2").classList.remove("on");$("c-msg").className="msg";$("c-num").focus()}
+$("c-reset").onclick=cReset;
+onEnter($("c-num"),()=>once(async()=>{const r=await post("card",{number:$("c-num").value});show($("c-msg"),r);if(r.next==="stickers"){cNum=r.number;$("c-num").disabled=true;$("c2").classList.add("on")}else{$("c-num").select()}}));
+$("c-yes").onclick=()=>once(async()=>{const r=await post("enter",{number:cNum});show($("c-msg"),r);$("c2").classList.remove("on");stats();cTimer=setTimeout(cReset,7000)});
+$("c-no").onclick=()=>{show($("c-msg"),{color:"red",msg:"Give the card back.",small:"Tell them which stickers are missing. They can come back when the card is full."});$("c2").classList.remove("on");cTimer=setTimeout(cReset,7000)};
+
+// RAFFLE
+onEnter($("r-num"),()=>once(async()=>{if(!$("r-prize").value.trim()){show($("r-msg"),{color:"red",msg:"Type the prize first."});return}const r=await post("winner",{number:$("r-num").value,prize:$("r-prize").value});show($("r-msg"),r);$("r-num").select()}));
+
+// SEARCH
+let fT=null;$("f-q").addEventListener("input",()=>{clearTimeout(fT);fT=setTimeout(async()=>{search()},300)});
+async function search(){const q=$("f-q").value.trim();if(!q){$("f-res").innerHTML="";return}const r=await post("lookup",{q});$("f-res").innerHTML=r.rows.length?"<tr><th>Voucher</th><th>Name</th><th>Phone</th><th>Brand</th><th>Given</th><th>In raffle</th><th>Prize</th><th></th></tr>"+r.rows.map(x=>`<tr><td><b>${x.number}</b></td><td>${esc(x.name)}</td><td>${x.phone}</td><td>${esc(x.brand)}</td><td>${x.given} · ${esc(x.laptop)}</td><td>${x.entered?"✔":""}</td><td>${esc(x.prize)}</td><td>${x.prize?"":x.entered?`<button class="u" data-n="${x.number}" data-w="entry">Undo raffle entry</button>`:`<button class="u" data-n="${x.number}" data-w="voucher">Undo voucher</button>`}</td></tr>`).join(""):"<tr><td>Nothing found.</td></tr>"}
+$("f-res").addEventListener("click",e=>{const b=e.target.closest(".u");if(!b)return;const what=b.dataset.w==="entry"?"remove the raffle entry for card "+b.dataset.n:"free voucher "+b.dataset.n+" so it can be given again";const pw=prompt("Undo: "+what+".\n\nType the booth password to confirm:");if(!pw)return;once(async()=>{const r=await post("undo",{number:b.dataset.n,what:b.dataset.w,password:pw});alert(r.msg);stats();search()})});
+
+// SETUP
+async function loadSetup(){const s=await getStats();if(!s)return;if(!$("s-brands").value)$("s-brands").value=s.brand_text;const sh=s.sheet||{};$("sh-state").innerHTML=!sh.configured?"<b style=\"color:#e3262b\">Not set up on the server yet.</b> Use the hand import below.":sh.error?`<b style="color:#e3262b">Problem reading the sheet:</b> ${esc(sh.error)}`:`<b style="color:#1f9d55">✔ Reading new sign-ups automatically every 2 minutes.</b> Last checked ${esc(sh.last_ok||"…")}.`;$("s-table").innerHTML=s.brands.length?"<tr><th>Brand</th><th>Numbers</th><th>Given</th><th>Left</th></tr>"+s.brands.map(b=>`<tr><td>${esc(b.name)}</td><td>${b.first}–${b.last}</td><td>${b.given}</td><td><b>${b.total-b.given}</b></td></tr>`).join(""):""}
+$("s-save").onclick=()=>{const pw=prompt("Type the booth password to save the brands:");if(!pw)return;once(async()=>{const r=await post("brands",{text:$("s-brands").value,password:pw});show($("s-msg"),r);loadSetup()})};
+$("sh-now").onclick=()=>once(async()=>{const r=await post("sync_now",{});show($("sh-msg"),r);stats();loadSetup()});
+$("s-file").onchange=async e=>{const f=e.target.files[0];if(!f)return;const r=await post("import_csv",{csv:await f.text()});show($("i-msg"),r);stats();e.target.value=""};
+
+// status
+async function getStats(){const r=await fetch("/booth/api/stats",{cache:"no-store",headers:{"Authorization":"Bearer "+token}});if(r.status===401){needLogin();return null}return r.json()}
+async function stats(){try{const s=await getStats();if(!s)return;$("st").textContent=`${s.signups} signed up · ${s.given} vouchers given · ${s.entries} in raffle`;$("offline").style.display="none"}catch(e){$("offline").style.display="block"}}
+document.querySelectorAll("[data-dl]").forEach(a=>a.onclick=e=>{e.preventDefault();location.href="/booth/export/"+a.dataset.dl+"?t="+encodeURIComponent(token)});
+if(token)stats();else needLogin();setInterval(()=>{if(token)stats()},5000);
+$("g-phone").focus();
+</script>
+</body></html>

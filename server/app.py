@@ -13,6 +13,7 @@ Environment variables:
   PREVIEW_KEY            lets the team open the real site while on hold: /?preview=<key>
   APPLICATIONS_CLOSE_AT  deadline in Cairo time (default 2026-11-12T23:59:59)
   BACKUP_DIR             where nightly database backups go (default: next to the database)
+  BOOTH_PASSWORD         password for the staff booth at /booth (empty = booth locked)
   PORT                   port to listen on (default: 5000)
 """
 
@@ -129,6 +130,10 @@ sync = SheetSync(db, os.environ.get("SHEET_WEBAPP_URL"), os.environ.get("SHEET_S
 sync.start()
 
 app = Flask(__name__, static_folder=None)
+
+# Staff booth at /booth (vouchers, Loka Haul cards, raffle). Own database; see booth.py.
+from booth import create_booth_blueprint  # noqa: E402
+app.register_blueprint(create_booth_blueprint(PROJECT_ROOT, DATABASE_PATH))
 
 
 def _backup_loop():
