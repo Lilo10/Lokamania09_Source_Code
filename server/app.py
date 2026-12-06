@@ -135,6 +135,10 @@ app = Flask(__name__, static_folder=None)
 from booth import create_booth_blueprint  # noqa: E402
 app.register_blueprint(create_booth_blueprint(PROJECT_ROOT, DATABASE_PATH))
 
+# Post-event brand feedback survey at /survey. Own database; see survey.py.
+from survey import create_survey_blueprint  # noqa: E402
+app.register_blueprint(create_survey_blueprint(PROJECT_ROOT, DATABASE_PATH))
+
 
 def _backup_loop():
     """Copy the database once a day; keep 30 days of copies."""

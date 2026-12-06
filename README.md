@@ -60,3 +60,18 @@ Then open http://127.0.0.1:5000 and http://127.0.0.1:5000/admin. Locally the dat
 Lokamania 09's data was exported to `Lokamania09_FINAL_EXPORT_2026-10-21.xlsx`; the 09 workbook also
 remains untouched on the Railway volume. `server/excel_db.py`, `make_plan.py` and `deploy/vps/` are
 Lokamania 09 leftovers and are no longer used.
+
+## Brand feedback survey (Lokamania 10)
+
+Page: `/survey` (file `survey.html`). Code: `server/survey.py`. Sheet script: `google-sheet/Survey10.gs`.
+Answers are saved in their own database (`survey10.db`, next to the main one, with daily backups) and copied to a Google Sheet.
+A brand that submits twice is kept both times; the later row is marked "Repeat of #N" (same brand name or same WhatsApp number).
+
+Environment variables:
+
+- `SURVEY_SHEET_URL` and `SURVEY_SHEET_SECRET`: the Apps Script web app URL and its secret code (survey still saves without them; rows sync once they are set).
+- `SURVEY_CLOSED=1`: close the survey (page shows a thank-you, no new answers). Remove or set 0 to reopen.
+- `SURVEY_CLOSE_AT`: optional automatic closing time (Cairo time).
+- `SURVEY_EXPORT_KEY`: optional; enables `/survey/export.csv?key=...` as a backup download.
+- `SURVEY_DATABASE_PATH`: optional database location.
+- `SURVEY_FULL_RESYNC=1`: re-send every saved answer to the sheet on the next start (then remove it).
