@@ -22,6 +22,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+from contextlib import contextmanager
 import logging
 import os
 import re
@@ -288,12 +289,25 @@ def create_survey_blueprint(project_root: Path, main_db_path: str) -> Blueprint:
 
     Path(db_path).parent.mkdir(parents=True, exist_ok=True)
 
+    @contextmanager
     def conn():
+        """One short-lived connection: commit on success, roll back on error, ALWAYS close.
+        Same safe settings as the main database (rollback journal, no WAL)."""
         c = sqlite3.connect(db_path, timeout=30)
         c.row_factory = sqlite3.Row
-        return c
+        try:
+            c.execute("PRAGMA busy_timeout=30000")
+            c.execute("PRAGMA synchronous=FULL")
+            yield c
+            c.commit()
+        except BaseException:
+            c.rollback()
+            raise
+        finally:
+            c.close()
 
     with conn() as c:
+        c.execute("PRAGMA journal_mode=DELETE")
         c.executescript(SCHEMA)
 
     # ---------------------------------------------------------- open / closed
@@ -336,18 +350,28 @@ def create_survey_blueprint(project_root: Path, main_db_path: str) -> Blueprint:
         return out
 
     def save(clean):
+        for attempt in range(4):
+            try:
+                return _save(clean)
+            except sqlite3.OperationalError as exc:
+                log.warning("Survey save attempt %d failed: %s (db %s)", attempt + 1, exc, db_path)
+                if attempt == 3:
+                    raise
+                time.sleep(0.5 * (attempt + 1))
+
+    def _save(clean):
         bk, pk = brand_key(clean["brand"]), phone_key(clean["reach"])
         digest = sha256(json.dumps(clean, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
         now = datetime.now(timezone.utc)
         with lock, conn() as c:
-            dup = c.execute(
+            dups = c.execute(
                 "SELECT seq FROM responses WHERE payload_hash=? AND submitted_at>? LIMIT 1",
-                (digest, (now - timedelta(minutes=2)).isoformat(timespec="seconds"))).fetchone()
-            if dup:
-                return dup["seq"], False  # an accidental double click: not a repeat
+                (digest, (now - timedelta(minutes=2)).isoformat(timespec="seconds"))).fetchall()
+            if dups:
+                return dups[0]["seq"], False  # an accidental double click: not a repeat
             first = c.execute(
                 "SELECT MIN(seq) AS s FROM responses WHERE (brand_key<>'' AND brand_key=?) "
-                "OR (phone_key<>'' AND phone_key=?)", (bk, pk)).fetchone()["s"]
+                "OR (phone_key<>'' AND phone_key=?)", (bk, pk)).fetchall()[0]["s"]
             cur = c.execute(
                 "INSERT INTO responses(submitted_at, brand_key, phone_key, repeat_of, "
                 "payload_hash, data, synced) VALUES (?,?,?,?,?,?,0)",
@@ -435,12 +459,14 @@ def create_survey_blueprint(project_root: Path, main_db_path: str) -> Blueprint:
                 dest = backup_dir / f"survey10_{stamp}.db"
                 if not dest.exists():
                     backup_dir.mkdir(parents=True, exist_ok=True)
-                    src = sqlite3.connect(db_path)
-                    dst = sqlite3.connect(dest)
-                    with dst:
-                        src.backup(dst)
-                    src.close()
-                    dst.close()
+                    src = sqlite3.connect(db_path, timeout=30)
+                    dst = sqlite3.connect(dest, timeout=30)
+                    try:
+                        with dst:
+                            src.backup(dst)
+                    finally:
+                        src.close()
+                        dst.close()
                     log.info("Survey backup written: %s", dest)
                 for old in sorted(backup_dir.glob("survey10_*.db"))[:-30]:
                     old.unlink()
@@ -465,8 +491,16 @@ def create_survey_blueprint(project_root: Path, main_db_path: str) -> Blueprint:
 
     @bp.get("/survey/api/status")
     def status():
+        db_ok, db_error = True, ""
+        try:
+            with conn() as c:
+                c.execute("BEGIN IMMEDIATE")   # can we take the write lock right now?
+                c.rollback()
+        except Exception as exc:  # shown here so a problem is visible without reading logs
+            db_ok, db_error = False, f"{type(exc).__name__}: {exc}"[:200]
         return jsonify(ok=True, open=is_open(), sheet_sync=state["configured"],
-                       pending=pending_count())
+                       pending=pending_count() if db_ok else None,
+                       db_writable=db_ok, db_error=db_error, db_file=str(db_path))
 
     @bp.post("/survey/api/submit")
     def submit():
