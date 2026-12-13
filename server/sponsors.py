@@ -184,7 +184,8 @@ def create_sponsors_blueprint(project_root: Path, main_db_path: str) -> Blueprin
             c.executemany(f"UPDATE enquiries SET {col}=1 WHERE seq=?", [(s,) for s in seqs])
 
     # ------------------------------------------------------------ sheet sync
-    state = {"sheet": bool(sheet_url and sheet_secret), "last_error": None}
+    state = {"sheet": bool(sheet_url and sheet_secret), "last_error": None, "last_attempt": None, "last_ok": None, "pid": None}
+    thread_box = {"t": None}
     wake = threading.Event()
 
     def post_rows(rows):
@@ -207,6 +208,7 @@ def create_sponsors_blueprint(project_root: Path, main_db_path: str) -> Blueprin
             wake.wait(timeout=60)
             wake.clear()
             errors = []
+            state["last_attempt"] = datetime.now(CAIRO).strftime("%H:%M:%S")
             if state["sheet"]:
                 try:
                     rows = fetch("synced=0")
@@ -223,10 +225,21 @@ def create_sponsors_blueprint(project_root: Path, main_db_path: str) -> Blueprin
                 wake.set()
             else:
                 state["last_error"] = None
+                state["last_ok"] = datetime.now(CAIRO).strftime("%H:%M:%S")
                 backoff = 5
 
-    threading.Thread(target=worker, name="sponsors-worker", daemon=True).start()
-    wake.set()  # on start-up, send anything left over from before
+    def ensure_worker():
+        """Start the sync thread, or restart it if this process lost it (e.g. after a fork)."""
+        t = thread_box["t"]
+        if t is not None and t.is_alive() and state["pid"] == os.getpid():
+            return
+        state["pid"] = os.getpid()
+        t = threading.Thread(target=worker, name="sponsors-worker", daemon=True)
+        thread_box["t"] = t
+        t.start()
+        wake.set()
+
+    ensure_worker()
 
     # ----------------------------------------------------------------- routes
     bp = Blueprint("sponsors", __name__)
@@ -247,11 +260,13 @@ def create_sponsors_blueprint(project_root: Path, main_db_path: str) -> Blueprin
 
     @bp.get("/sponsors/api/status")
     def status():
+        ensure_worker()
         with conn() as c:
             n = c.execute("SELECT COUNT(*) AS n FROM enquiries").fetchone()["n"]
             p = c.execute("SELECT COUNT(*) AS n FROM enquiries WHERE synced=0").fetchone()["n"]
         return jsonify(ok=True, enquiries=n, sheet_configured=state["sheet"], sheet_pending=p,
-                       last_error=state["last_error"])
+                       last_error=state["last_error"], last_attempt=state["last_attempt"],
+                       last_ok=state["last_ok"], worker_alive=thread_box["t"].is_alive())
 
     @bp.post("/sponsors/api/submit")
     def submit():
@@ -274,6 +289,7 @@ def create_sponsors_blueprint(project_root: Path, main_db_path: str) -> Blueprin
         except ValidationError as exc:
             return jsonify(ok=False, error=str(exc)), 400
         seq, created = save(clean)
+        ensure_worker()
         if created:
             wake.set()
         return jsonify(ok=True, number=seq)
