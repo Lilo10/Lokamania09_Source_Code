@@ -139,6 +139,10 @@ app.register_blueprint(create_booth_blueprint(PROJECT_ROOT, DATABASE_PATH))
 from survey import create_survey_blueprint  # noqa: E402
 app.register_blueprint(create_survey_blueprint(PROJECT_ROOT, DATABASE_PATH))
 
+# Sponsor enquiries at /sponsors. Own database, Google Sheet and e-mail; see sponsors.py.
+from sponsors import create_sponsors_blueprint  # noqa: E402
+app.register_blueprint(create_sponsors_blueprint(PROJECT_ROOT, DATABASE_PATH))
+
 
 def _backup_loop():
     """Copy the database once a day; keep 30 days of copies."""
