@@ -143,6 +143,10 @@ app.register_blueprint(create_survey_blueprint(PROJECT_ROOT, DATABASE_PATH))
 from sponsors import create_sponsors_blueprint  # noqa: E402
 app.register_blueprint(create_sponsors_blueprint(PROJECT_ROOT, DATABASE_PATH))
 
+# Join-the-team applications at /team. Own database and Google Sheet; see team.py.
+from team import create_team_blueprint  # noqa: E402
+app.register_blueprint(create_team_blueprint(PROJECT_ROOT, DATABASE_PATH))
+
 
 def _backup_loop():
     """Copy the database once a day; keep 30 days of copies."""

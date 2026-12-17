@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en"><head><title>Join the Lokamania team</title>
+<meta name="description" content="Be part of the crew that makes Lokamania happen. Pick your role and apply to join the team.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/assets/sponsors/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Bowlby+One&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f0e3}
+a{color:inherit;text-decoration:none}
+.pg{--bl:#0d00f1;--or:#ec693d;--cr:#f7f0e3;--wh:#fff;color:var(--bl);font-family:Poppins,Arial,sans-serif;background:var(--cr);min-width:320px;overflow:hidden;position:relative}
+.d{font-family:'Bowlby One',Arial,sans-serif;font-weight:400;text-transform:uppercase;line-height:.98;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;position:relative}
+.eb{font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px;color:var(--or)}
+.btn{display:inline-flex;align-items:center;gap:14px;font:700 17px Poppins,Arial,sans-serif;padding:16px 30px;border-radius:999px;border:0;cursor:pointer;transition:transform .25s ease,background .25s ease,color .25s ease}
+.btn.or{background:var(--or);color:var(--wh)}.btn.or:hover{background:var(--bl);transform:translateY(-2px)}
+.btn.ol{background:transparent;color:var(--bl);box-shadow:inset 0 0 0 3px var(--bl)}.btn.ol:hover{background:var(--bl);color:var(--wh)}
+.btn.wh{background:var(--wh);color:var(--bl)}.btn.wh:hover{background:var(--cr)}
+.btn svg{width:26px;height:20px;transition:transform .25s}.btn:hover svg{transform:translateX(5px)}
+.nl{font-weight:600;font-size:15px;color:var(--wh);transition:color .2s}.nl:hover{color:var(--or)}
+.hero{background:var(--bl);color:var(--wh);position:relative;padding-bottom:150px}
+.nav{display:flex;align-items:center;justify-content:space-between;padding-top:20px}
+.nav .lk{display:flex;align-items:center;gap:30px}
+.nav img{display:block;height:54px;width:auto}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) 480px;gap:30px;align-items:center;padding-top:40px}
+.hero h1{font-size:clamp(44px,5.4vw,78px);color:var(--cr);transform:rotate(-2deg);transform-origin:left}
+.hero h1 b{color:var(--or);font-weight:400}
+.hero .u{width:min(70%,420px);margin:10px 0 0 6px;transform:rotate(-2deg);display:block;height:20px}
+.hero .lead{font-size:clamp(18px,1.7vw,22px);line-height:1.6;max-width:28em;margin:34px 0 0;font-weight:500}
+.hero .hb{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.ph{position:relative;height:430px}
+.po{position:absolute;margin:0;background:#fff;padding:9px;box-shadow:0 18px 30px -12px rgba(0,0,40,.55);transition:transform .35s}
+.po img{display:block;width:100%;object-fit:cover}
+.po.a{left:0;top:30px;width:330px;transform:rotate(-4deg);z-index:2}.po.a img{aspect-ratio:8/7}
+.po.b{left:270px;top:0;width:210px;transform:rotate(5deg);z-index:3}.po.b img{aspect-ratio:4/5;object-position:50% 38%}
+.po:hover{transform:rotate(0) scale(1.03)!important;z-index:9}
+.tp{position:absolute;width:84px;height:24px;background:var(--or);z-index:6;opacity:.95}
+.tp.t1{left:120px;top:20px;transform:rotate(-10deg)}.tp.t2{left:350px;top:-8px;transform:rotate(14deg)}
+.bu{position:absolute;left:230px;top:250px;width:150px;height:150px;z-index:4}
+.wv{position:absolute;left:0;bottom:-1px;width:100%;height:130px;display:block}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);padding-top:20px}
+.stat{text-align:center;padding:4px 10px;border-left:2px solid var(--or)}.stat:first-child{border-left:0}
+.stat .n{font:400 clamp(36px,4.4vw,64px)/1 'Bowlby One',Arial,sans-serif}
+.stat .l{font-weight:600;font-size:clamp(15px,1.5vw,19px);margin-top:10px}
+.cr{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:22px;align-items:center;padding-top:90px}
+.cr figure{margin:0;background:#fff;padding:9px;box-shadow:0 18px 30px -12px rgba(0,0,40,.45);transition:transform .35s}
+.cr img{display:block;width:100%;object-fit:cover}
+.cp1{transform:rotate(-2.5deg)}.cp1 img,.cp3 img{aspect-ratio:4/5}.cp1 img{object-position:50% 30%}.cp3 img{object-position:50% 38%}
+.cp2{transform:rotate(1.5deg)}.cp2 img{aspect-ratio:8/7}
+.cp3{transform:rotate(-2deg)}
+.cr figure:hover{transform:rotate(0) scale(1.03)}
+.sec{padding-top:100px}
+.sec .hd{text-align:center;margin-bottom:56px}
+.sec h2{font-size:clamp(34px,4.6vw,64px)}
+.sec .u{display:block;width:min(50%,380px);height:24px;margin:6px auto 0}
+.sec .sub{margin:20px auto 0;font-size:18px;line-height:1.6;max-width:34em;font-weight:500}
+.rg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rc{position:relative;text-align:left;font:inherit;color:var(--bl);background:#f8e6cd;border:0;border-radius:14px 40px 14px 14px;padding:30px 28px 28px;cursor:pointer;min-height:210px;display:flex;flex-direction:column;transition:transform .3s,background .3s,color .3s}
+.rc:nth-child(3n+2){border-radius:14px 14px 40px 14px}.rc:nth-child(3n){border-radius:40px 14px 14px 14px}
+.rc:hover{transform:translateY(-6px) rotate(-1deg)}
+.rc .no{font:400 38px/1 'Bowlby One',Arial,sans-serif;color:var(--or);margin-bottom:12px}
+.rc h3{font:400 clamp(20px,1.9vw,26px)/1.08 'Bowlby One',Arial,sans-serif;text-transform:uppercase;margin:0 0 10px}
+.rc p{margin:0;font-size:15.5px;line-height:1.55;font-weight:500;flex:1}
+.rc .ck{position:absolute;right:20px;top:20px;width:30px;height:30px;border-radius:50%;box-shadow:inset 0 0 0 3px var(--bl);background:transparent;display:flex;align-items:center;justify-content:center;color:transparent;transition:all .2s}
+.rc .ck svg{width:16px;height:16px}
+.rc.on{background:var(--bl);color:var(--wh);transform:rotate(-1deg)}
+.rc.on .ck{background:var(--or);box-shadow:none;color:var(--wh)}
+.rc.on .no{color:var(--or)}
+.pick{text-align:center;margin:32px 0 0;font-weight:700;font-size:16px}
+.pick span{color:var(--or)}
+.fm{background:var(--bl);color:var(--wh);position:relative;margin-top:120px;padding:150px 0 150px}
+.fm .wt{position:absolute;left:0;top:-1px;width:100%;height:110px}
+.eg{display:grid;grid-template-columns:minmax(0,4fr) 2px minmax(0,7fr);gap:50px;align-items:start}
+.eg h2{font-size:clamp(36px,4.4vw,60px);color:var(--wh)}
+.eg .u{display:block;width:80%;height:22px;margin-top:6px}
+.eg .cp{font-size:18px;line-height:1.55;margin:30px 0 0;max-width:20em}
+.vd{background:rgba(255,255,255,.85);align-self:stretch;min-height:300px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 22px}
+.f label,.fl{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.f label i,.fl i{color:var(--or);font-style:normal}
+.f input,.f select,.f textarea{width:100%;font:500 16px Poppins,Arial,sans-serif;color:var(--bl);background:var(--cr);border:0;border-radius:12px;padding:14px 16px;outline:2px solid transparent;transition:outline-color .2s;min-height:50px}
+.f input:focus,.f select:focus,.f textarea:focus{outline-color:var(--or)}
+.f textarea{min-height:100px;resize:vertical}
+.f input::placeholder,.f textarea::placeholder{color:rgba(13,0,241,.5)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:10px;background:var(--cr);color:var(--bl);border-radius:999px;padding:11px 20px;font-weight:600;font-size:15px;cursor:pointer}
+.chip input{width:18px;height:18px;accent-color:var(--or);margin:0}
+.cons{display:flex;gap:12px;margin-top:24px;font-size:15px;align-items:center}
+.cons input{width:20px;height:20px;accent-color:var(--or);flex:none}
+.ok{text-align:center;padding:30px 0}
+.ok .d{font-size:clamp(34px,4vw,56px);color:var(--wh)}
+.ok p{max-width:30em;margin:18px auto 28px;font-size:18px;line-height:1.6}
+.ft{background:var(--bl);color:var(--cr);position:relative;margin-top:120px;padding:120px 0 44px}
+.ft .wt{position:absolute;left:0;top:-1px;width:100%;height:110px}
+.big{font-size:clamp(34px,5vw,72px);margin:0 0 40px}.big b{color:var(--or);font-weight:400}
+.ftl{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.fg2{display:flex;flex-wrap:wrap;gap:12px 36px;font-weight:600;font-size:16px}
+@media(max-width:980px){
+.hero{padding-bottom:120px}.hg{grid-template-columns:1fr}.ph{height:auto;display:grid;grid-template-columns:1.5fr 1fr;gap:14px;align-items:center;margin-top:20px}
+.po,.po.a,.po.b{position:relative;left:auto;top:auto;width:auto}.tp,.bu{display:none}
+.stats{grid-template-columns:1fr}.stat{border-left:0;border-top:2px solid var(--or);padding:18px 10px}.stat:first-child{border-top:0}
+.rg{grid-template-columns:1fr}.eg{grid-template-columns:1fr}.vd{display:none}.cr{grid-template-columns:1fr 1fr;padding-top:60px}.cp2{grid-column:1/-1;order:-1}
+.wrap{padding-left:20px;padding-right:20px}.nav .lk .nl{display:none}
+}
+
+.err{background:#fff;color:#b3261e;font-weight:600;border-radius:12px;padding:12px 16px;margin-top:18px;display:none}
+.err.on{display:block}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.btn[disabled]{opacity:.6;cursor:wait}
+.f input.bad,.f select.bad,.f textarea.bad{outline-color:#fff;background:#ffe3d6}
+.rc:focus-visible,.btn:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+</style></head><body>
+<div class="pg" id="top">
+<section class="hero">
+<div class="wrap nav"><a href="/"><img src="/assets/sponsors/logo.png" alt="Lokamania"></a>
+<div class="lk"><a class="nl" href="/">Lokamania home</a><a class="btn or" href="#apply" style="padding:11px 22px;font-size:15px">Apply</a></div></div>
+<div class="wrap hg">
+<div><p class="eb" style="margin-bottom:6px">Join the team</p>
+<h1 class="d">Make<br>Lokamania <b>with us.</b></h1>
+<svg class="u" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C80 4 160 20 240 10 S360 6 396 12" fill="none" stroke="#ec693d" stroke-width="9" stroke-linecap="round"></path></svg>
+<p class="lead">Behind every Lokamania is a crew in red vests running the doors, the zones, the stage and everything in between. Pick your role and come be one of them.</p>
+<div class="hb"><a class="btn or" href="#roles">See the roles <svg viewBox="0 0 26 20" aria-hidden="true"><path d="M2 10 H22 M14 3 L22 10 L14 17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><a class="btn wh" href="#apply">Apply now</a></div></div>
+<div class="ph"><figure class="po a"><img src="/assets/team/hero-1.jpg" alt="The Lokamania crew"></figure><figure class="po b"><img src="/assets/team/hero-2.jpg" alt="Two crew members from behind in their Loka Mania Crew vests"></figure><span class="tp t1"></span><span class="tp t2"></span>
+<svg class="bu" viewBox="0 0 200 200" aria-hidden="true"><path d="M200 70 L128 82 L168 10 L104 62 L84 0 L72 66 L8 40 L58 96 L0 130 L66 132 L44 196 L100 150 L124 200 L138 140 L200 156 L150 110Z" fill="#ec693d"></path></svg></div>
+</div>
+<svg class="wv" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C140 120 280 110 420 70 S700 10 860 50 S1180 120 1300 80 S1400 40 1440 50 V130 H0Z" fill="#f7f0e3"></path></svg>
+</section>
+<section class="wrap stats" aria-label="Lokamania in numbers">
+<div class="stat"><div class="n">10</div><div class="l">Editions and counting</div></div>
+<div class="stat"><div class="n">150K+</div><div class="l">Shoppers we look after</div></div>
+<div class="stat"><div class="n">500+</div><div class="l">Brands we work with</div></div>
+</section>
+<section class="wrap cr" aria-label="The Lokamania crew">
+<figure class="cp1"><img src="/assets/team/crew-1.jpg" alt="Two crew members in their vests"></figure><figure class="cp2"><img src="/assets/team/crew-2.jpg" alt="The crew under the Lokamania arch"></figure><figure class="cp3"><img src="/assets/team/crew-3.jpg" alt="Crew at the voucher desk"></figure>
+</section>
+<section class="wrap sec" id="roles">
+<div class="hd"><p class="eb">Where would you fit?</p><h2 class="d">Pick your role.</h2><svg class="brush u" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C80 4 160 20 240 10 S360 6 396 12" fill="none" stroke="#ec693d" stroke-width="9" stroke-linecap="round"></path></svg><p class="sub">Tap up to three roles you'd love to take on. You can pick the same ones again in the form below.</p></div>
+<div class="rg" id="rg"></div>
+<p class="pick" id="pickText">Pick up to three roles</p>
+</section>
+<section class="fm" id="apply"><svg class="wt" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V50 C1300 90 1160 100 1000 60 S700 10 520 50 S180 100 0 60Z" fill="#f7f0e3"></path></svg>
+<div class="wrap">
+<div class="eg">
+<div><p class="eb">Apply to join</p><h2 class="d">Tell us about you.</h2><svg class="u" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C80 4 160 20 240 10 S360 6 396 12" fill="none" stroke="#ec693d" stroke-width="9" stroke-linecap="round"></path></svg><p class="cp">It takes two minutes. We read every application and get back to you on WhatsApp.</p></div>
+<div class="vd" aria-hidden="true"></div>
+<form id="tf" novalidate>
+<div class="fg">
+<div class="f"><label for="name">Full name <i>*</i></label><input id="name" maxlength="120" autocomplete="name" placeholder="First and last name"></div>
+<div class="f"><label for="phone">Phone / WhatsApp <i>*</i></label><input id="phone" type="tel" maxlength="40" autocomplete="tel" placeholder="01x xxxx xxxx"></div>
+<div class="f"><label for="email">Email <i>*</i></label><input id="email" type="email" maxlength="160" autocomplete="email" placeholder="you@email.com"></div>
+<div class="f"><label for="age">Age <i>*</i></label><input id="age" inputmode="numeric" maxlength="2" placeholder="e.g. 21"></div>
+<div class="f"><label for="workplace">University or workplace <i>*</i></label><input id="workplace" maxlength="160" placeholder="Where you study or work"></div>
+<div class="f"><label for="instagram">Instagram</label><input id="instagram" maxlength="80" placeholder="@you (optional)"></div>
+<div class="f" style="grid-column:1/-1"><label for="rolesView">The roles you picked <i>*</i></label><input id="rolesView" placeholder="Tap up to three roles above" readonly></div>
+<div class="f" style="grid-column:1/-1"><label for="portfolio">Link to your work</label><input id="portfolio" maxlength="300" placeholder="Optional. Portfolio, Instagram or Drive link"></div>
+<div class="f"><label for="been">Been on the Lokamania team before? <i>*</i></label><select id="been"><option value="">Choose one</option><option>No, this would be my first time</option><option>Once</option><option>2 to 4 editions</option><option>5 or more editions</option></select></div>
+<div class="f"><label for="briefing">Can you attend the pre-event briefing? <i>*</i></label><select id="briefing"><option value="">Choose one</option><option>Yes</option><option>Maybe, I'll confirm later</option><option>No</option></select></div>
+<div class="f" style="grid-column:1/-1"><label for="notes">Anything else we should know?</label><textarea id="notes" maxlength="2000" placeholder="Optional. Skills, a past role, a fun fact"></textarea></div>
+</div>
+<div class="hp" aria-hidden="true"><label>Leave this empty <input id="website_url" tabindex="-1" autocomplete="off"></label></div>
+<label class="cons"><input type="checkbox" id="consent"> I agree that Lokamania may contact me about joining the team.</label>
+<div class="err" id="err" role="alert"></div>
+<div style="margin-top:28px"><button class="btn or" id="go" type="submit">Send my application <svg viewBox="0 0 26 20" aria-hidden="true"><path d="M2 10 H22 M14 3 L22 10 L14 17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div>
+</form>
+</div>
+</div>
+<svg class="wt" style="top:auto;bottom:-1px;transform:scaleY(-1)" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V50 C1300 90 1160 100 1000 60 S700 10 520 50 S180 100 0 60Z" fill="#f7f0e3"></path></svg>
+</section>
+<footer class="ft" style="margin-top:0;padding-top:70px"><div class="wrap"><p class="big d">See you at<br><b>Lokamania.</b></p>
+<div class="ftl"><a class="btn or" href="/brand_applications">Apply as a brand</a><a class="btn wh" href="/pass">Come as a shopper</a><a class="btn wh" href="/sponsors">Become a sponsor</a></div>
+<div class="fg2"><a href="https://instagram.com/_lokamania">@_lokamania</a><a href="mailto:connect@mylokamania.com">connect@mylokamania.com</a></div></div></footer>
+</div>
+
+<script>
+(function(){
+var ROLES=[
+{id:'ops',name:'Operations volunteer',desc:'On the floor keeping the event running: doors, queues, crowd flow, and helping shoppers and brands.'},
+{id:'zone',name:'Zone leader',desc:'Lead a section of the event and the volunteers in it. You are the first call when something comes up.'},
+{id:'prod',name:'Production',desc:'Setup, stage, sound and booths. Build the event before the doors open and break it down after.'},
+{id:'brands',name:'Brand relations',desc:'Be the friendly point of contact for brands: onboarding, load-in and making sure they have what they need.'},
+{id:'sales',name:'Sales',desc:"Stand at a brand's booth and sell for them. Greet shoppers, tell the brand's story and close the sale."},
+{id:'photo',name:'Photographer',desc:'Shoot the event: brands, shoppers, the crew and the moments in between. Bring your own camera.'},
+{id:'video',name:'Videographer',desc:'Film the day for reels, recaps and brand content, from the doors opening to the last song.'},
+{id:'creator',name:'Content creator',desc:'Make things people love to watch and share: reels, stories, trends and behind-the-scenes at the event.'},
+{id:'social',name:'Social media',desc:'Run our Instagram before, during and after the event: posting, stories, replies and live updates.'},
+{id:'design',name:'Design',desc:'Signage, stickers, posts and print. Make everything you see at Lokamania look and feel like Lokamania.'},
+{id:'partners',name:'Sponsorships',desc:'Help bring in and look after the partners who back the event.'},
+{id:'shopper',name:'Shopper experience',desc:'Be the friendly face for shoppers at the voucher desk, info point and prize wheel. Hand out vouchers, stickers and prizes, and make every visit feel good.'}
+];
+var MAX=3,picked=[];
+var rg=document.getElementById('rg'),pickText=document.getElementById('pickText'),view=document.getElementById('rolesView');
+var CHECK='<span class="ck"><svg viewBox="0 0 16 16"><path d="M3 8.5 L6.5 12 L13 4.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>';
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function nameOf(id){for(var i=0;i<ROLES.length;i++)if(ROLES[i].id===id)return ROLES[i].name}
+function render(){
+ rg.innerHTML=ROLES.map(function(r,i){var on=picked.indexOf(r.id)>-1;
+  return '<button type="button" class="rc'+(on?' on':'')+'" data-id="'+r.id+'" aria-pressed="'+on+'">'+CHECK+'<span class="no">'+String(i+1).padStart(2,'0')+'</span><h3>'+esc(r.name)+'</h3><p>'+esc(r.desc)+'</p></button>'}).join('');
+ var names=picked.map(nameOf);
+ pickText.textContent=names.length===0?'Pick up to three roles':names.length===1?'You picked: '+names[0]:'You picked: '+names.join(' + ');
+ view.value=names.join(' + ');
+}
+rg.addEventListener('click',function(e){
+ var b=e.target.closest('.rc');if(!b)return;
+ var id=b.getAttribute('data-id'),at=picked.indexOf(id);
+ if(at>-1)picked.splice(at,1);else{if(picked.length>=MAX)picked.shift();picked.push(id)}
+ render();
+});
+render();
+var f=document.getElementById('tf'),err=document.getElementById('err'),go=document.getElementById('go');
+var label={name:'Full name',phone:'Phone / WhatsApp',email:'Email',age:'Age',workplace:'University or workplace',been:'Been on the team before',briefing:'Pre-event briefing'};
+function show(m){err.textContent=m;err.className='err on'}
+f.addEventListener('submit',function(e){
+ e.preventDefault();err.className='err';
+ document.querySelectorAll('.bad').forEach(function(x){x.classList.remove('bad')});
+ var d={},bad=null;
+ ['name','phone','email','age','workplace','instagram','portfolio','been','briefing','notes'].forEach(function(k){d[k]=document.getElementById(k).value.trim()});
+ var req=['name','phone','email','age','workplace'];
+ for(var i=0;i<req.length;i++){if(!d[req[i]]){bad=req[i];show('Please fill in: '+label[bad]+'.');break}}
+ if(!bad&&!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(d.email)){bad='email';show('Please enter a valid email address.')}
+ if(!bad&&d.phone.replace(/\D/g,'').length<7){bad='phone';show('Please enter a valid phone / WhatsApp number.')}
+ if(!bad&&!/^\d{1,2}$/.test(d.age)){bad='age';show('Please enter your age as a number.')}
+ if(!bad&&picked.length===0){show('Please pick at least one role above.');document.getElementById('roles').scrollIntoView({behavior:'smooth'});return}
+ if(!bad&&!d.been){bad='been';show('Please answer: Been on the team before.')}
+ if(!bad&&!d.briefing){bad='briefing';show('Please answer: Pre-event briefing.')}
+ if(!bad&&!document.getElementById('consent').checked){show('Please tick the box so we can contact you.');return}
+ if(bad){var el=document.getElementById(bad);el.classList.add('bad');el.focus();return}
+ d.roles=picked.slice();d.consent=true;d.website_url=document.getElementById('website_url').value;
+ go.disabled=true;
+ fetch('/team/api/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+ .then(function(r){return r.json().catch(function(){return{ok:false}})})
+ .then(function(j){if(j.ok){location.href='/team/thank-you'}else{show(j.error||'Something went wrong. Please try again, or email connect@mylokamania.com.');go.disabled=false}})
+ .catch(function(){show('We could not reach the server. Please check your connection and try again, or email connect@mylokamania.com.');go.disabled=false});
+});
+})();
+</script>
+</body></html>
