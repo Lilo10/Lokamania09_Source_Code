@@ -1,487 +1,102 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>The Loka Haul · Lokamania 10</title>
-<meta name="description" content="Free pre-registration for Lokamania 10, Black Friday weekend, November 26.27.28 at Majarrah, Sheikh Zayed. Doors are open to everyone. Sign up for The Loka Haul and a surprise brand voucher is waiting for you.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="The Loka Haul · Lokamania 10">
-<meta property="og:description" content="Free entry. Sign up and a surprise brand voucher is waiting for you at the Lokamania booth. November 26.27.28 · Majarrah, Sheikh Zayed.">
-<meta property="og:url" content="https://mylokamania.com/pass">
-<meta property="og:image" content="https://mylokamania.com/assets/lm10/og.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#000000">
-<link rel="icon" type="image/png" href="/assets/lm10/favicon.png">
-<link rel="apple-touch-icon" href="/assets/lm10/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Rye&display=swap">
+<html lang="en"><head><title>Come to Lokamania | Sign up</title>
+<meta name="description" content="Egypt's local brands, live and in person. Leave your details and we'll keep you in the loop about Lokamania.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/assets/sponsors/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Bowlby+One&display=swap">
 <style>
-/* Lokamania 10 · /pass. Same casino-marquee system as the home page:
-   black room, red neon, brass trims, cream playing-card paper. */
-:root{
-  --room:#000;--table:#110e0c;--red:#e5332a;--red-deep:#a81f18;--gold:#d6ab55;--cream:#f6ead0;--muted:#b8ab95;
-  --line:rgba(214,171,85,.28);
-  --display:"Archivo",Inter,"Helvetica Neue",Arial,sans-serif;
-  --saloon:"Rye",Georgia,"Times New Roman",serif;
-  color-scheme:dark;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;overflow-x:clip}
-body{margin:0;background:var(--room);color:var(--cream);font-family:var(--display);font-size:16px;line-height:1.6;overflow-x:clip}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--red)}
-img{max-width:100%;display:block}
+body{margin:0;background:#f7f0e3}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-h1,h2,h3{font-family:var(--display);font-stretch:85%;font-weight:900;text-transform:uppercase;letter-spacing:-.035em;line-height:.95;margin:0;text-wrap:balance}
-.eyebrow{font-family:var(--saloon);color:var(--gold);font-size:15px;letter-spacing:.06em;margin:0 0 14px}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.b{display:inline-flex;align-items:center;justify-content:center;font-family:Poppins,Arial,sans-serif;font-weight:700;font-size:17px;padding:16px 30px;border-radius:999px;min-height:48px;box-sizing:border-box;text-align:center;cursor:pointer;border:0}
+.gold{background:#ec693d;color:#fff;transition:background .25s,color .25s}.gold:hover{background:#fff;color:#0d00f1}
+.red{background:#ec693d;color:#fff;transition:background .25s,color .25s}.red:hover{background:#0d00f1}
+.line{box-shadow:inset 0 0 0 3px #0d00f1;color:#0d00f1;background:transparent;transition:background .25s,color .25s}.line:hover{background:#0d00f1;color:#fff}
+.nl{color:#fff;font-weight:600;font-size:15px}.nl:hover{color:#ec693d}
+.h{font-family:'Bowlby One',Arial,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02}
+.eb{margin:0 0 12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+.f label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+.f label i{color:#ec693d;font-style:normal}
+.f input,.f select,.f textarea{width:100%;box-sizing:border-box;font:500 16px Poppins,Arial,sans-serif;color:#0d00f1;background:#fff;border:0;outline:2px solid transparent;border-radius:14px;padding:14px 16px;min-height:50px}
+.f textarea{min-height:120px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline-color:#ec693d}.f input::placeholder,.f textarea::placeholder{color:rgba(13,0,241,.5)}
+.card{background:#f8e6cd;border-radius:14px 46px 14px 14px;padding:44px 44px;box-sizing:border-box}
+.opt{display:block;border-radius:16px;padding:14px 18px;background:#fff;cursor:pointer}
+.opt b{display:block;font-size:16px}.opt span{font-size:13px;opacity:.8}
 
-/* ticker */
-.ticker{background:var(--red);overflow:hidden;white-space:nowrap;font-stretch:80%;font-weight:900;text-transform:uppercase;letter-spacing:.02em;font-size:14px;padding-block:9px;position:sticky;top:env(safe-area-inset-top,0px);z-index:30}
-.ticker .run{display:inline-flex;gap:28px;padding-left:28px;animation:run 50s linear infinite}
-.ticker span::after{content:"♦";margin-left:28px;opacity:.7}
-@keyframes run{to{transform:translateX(-50%)}}
-
-/* nav */
-nav{border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
-nav .brand{display:flex;align-items:center;gap:6px}
-nav .brand img{height:26px;width:auto}
-nav .brand img.nb{height:30px}
-nav ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:26px;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
-nav ul a{color:var(--muted)}
-nav ul a:hover{color:var(--cream)}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-stretch:90%;font-weight:900;text-transform:uppercase;letter-spacing:.04em;border-radius:999px;padding:15px 26px;font-size:15px;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn-red{background:var(--red);color:var(--cream);box-shadow:0 0 0 4px rgba(229,51,42,.18),0 14px 40px rgba(229,51,42,.35)}
-.btn-red:hover{background:#f0443a}
-.btn-ghost{border-color:var(--gold);color:var(--gold)}
-.btn-ghost:hover{background:rgba(214,171,85,.1)}
-.btn.sm{padding:10px 18px;font-size:12px}
-nav ul a.btn{color:var(--cream)}
-
-/* hero */
-.hero{position:relative;overflow:hidden;padding-block:34px 70px;background:radial-gradient(48% 46% at 50% 40%,rgba(229,51,42,.22),transparent 70%)}
-.hero .wrap{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px}
-.free-tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--saloon);font-size:15px;letter-spacing:.04em;color:#1a1210;background:var(--gold);border-radius:999px;padding:6px 16px;transform:rotate(-3deg);box-shadow:0 8px 24px rgba(214,171,85,.25)}
-.hero .logo{width:min(420px,78vw);margin-top:10px;filter:drop-shadow(0 0 30px rgba(229,51,42,.35))}
-.hero h1{font-size:clamp(46px,9vw,108px);margin-top:4px}
-.hero h1 em{font-style:normal;color:var(--red);text-shadow:0 0 28px rgba(229,51,42,.55)}
-.hero .tagline{max-width:36em;color:var(--muted);font-size:clamp(17px,2.4vw,20px);margin:0}
-.hero .tagline b{color:var(--cream)}
-.date-chip{font-family:var(--saloon);color:var(--gold);font-size:15px;letter-spacing:.04em}
-.date-chip b{color:var(--cream);font-family:var(--display);font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
-.ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:6px}
-.deco{position:absolute;z-index:1;pointer-events:none}
-.deco.b1{width:130px;left:5%;top:56%;transform:rotate(-18deg);animation:bob 7s ease-in-out infinite}
-.deco.b2{width:80px;right:9%;top:10%;animation:bob 6s ease-in-out infinite reverse}
-.deco.c1{width:112px;right:7%;top:50%;transform:rotate(16deg);animation:bob 8s ease-in-out infinite}
-@keyframes bob{50%{translate:0 -14px}}
-
-/* countdown: four playing cards */
-.countdown{display:flex;gap:12px;margin-top:24px}
-.cd{position:relative;width:78px;aspect-ratio:5/6.6;background:var(--cream);color:#1a1210;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 14px 30px rgba(0,0,0,.55),inset 0 0 0 4px var(--cream),inset 0 0 0 5px rgba(168,31,24,.35)}
-.cd:nth-child(odd){transform:rotate(-3deg)}.cd:nth-child(even){transform:rotate(2.5deg)}
-.cd::before{content:attr(data-suit);position:absolute;top:6px;left:8px;font-size:12px;color:var(--red);line-height:1}
-.cd.k::before{color:#1a1210}
-.cd b{font-stretch:80%;font-weight:900;font-size:34px;line-height:1;color:var(--red);font-variant-numeric:tabular-nums}
-.cd.k b{color:#1a1210}
-.cd small{font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-top:4px}
-.cd-label{font-family:var(--saloon);color:var(--gold);font-size:14px;margin-top:6px}
-
-/* red band */
-.band{background:var(--red);position:relative}
-.band .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding-block:24px}
-.band b{font-stretch:95%;font-weight:900;text-transform:uppercase;font-size:clamp(20px,3.2vw,40px);line-height:1}
-.band b:last-child{text-align:right}
-.band .venue img{width:clamp(150px,18vw,230px)}
-.band .ball{width:clamp(90px,12vw,140px);margin-block:-56px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.45))}
-
-/* sections */
-section{padding-block:96px}
-h2{font-size:clamp(40px,6vw,76px)}
-h2 em{font-style:normal;color:var(--red)}
-.intro{max-width:38em;color:var(--muted);font-size:17px;margin:18px 0 0}
-.intro b{color:var(--cream)}
-
-/* perks */
-.perks-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
-.perks-head .signs{display:flex;gap:0;flex:none}
-.perks-head .signs img{width:150px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.6))}
-.perks-head .signs img:first-child{transform:rotate(-8deg)}
-.perks-head .signs img:last-child{transform:rotate(7deg);margin-left:-18px;width:120px}
-.subhead{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:46px 0 22px}
-.subhead h3{font-size:clamp(22px,3vw,30px);letter-spacing:-.02em}
-.tag-plus{font-family:var(--saloon);font-size:13px;background:var(--red);color:var(--cream);border-radius:8px;padding:4px 10px;transform:rotate(-2deg)}
-.surprise{display:grid;grid-template-columns:2fr 1fr;gap:22px;align-items:stretch}
-
-/* the voucher: a face-down card + red felt */
-.voucher{display:grid;grid-template-columns:190px 1fr;background:var(--table);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
-.facedown{display:grid;place-items:center;padding:26px 18px;background:radial-gradient(circle at 50% 40%,rgba(229,51,42,.25),transparent 70%);border-right:2px dashed var(--line)}
-.back{width:120px;aspect-ratio:5/7;border-radius:12px;background:var(--red-deep);border:5px solid var(--cream);box-shadow:0 18px 36px rgba(0,0,0,.6);transform:rotate(-7deg);display:grid;place-items:center;position:relative;overflow:hidden;transition:transform .3s}
-.back::before{content:"";position:absolute;inset:6px;border-radius:6px;border:1.5px solid rgba(246,234,208,.55);background:repeating-linear-gradient(45deg,rgba(246,234,208,.12) 0 6px,transparent 6px 12px)}
-.back span{position:relative;font-family:var(--saloon);font-size:54px;color:var(--cream);line-height:1;text-shadow:0 2px 0 rgba(0,0,0,.4)}
-.voucher:hover .back{transform:rotate(0) translateY(-6px)}
-.v-body{padding:30px 32px;display:flex;flex-direction:column;justify-content:center;gap:10px}
-.v-body small{font-family:var(--saloon);color:var(--gold);font-size:14px;letter-spacing:.04em}
-.v-body h3{font-size:clamp(28px,3.6vw,42px)}
-.v-body h3 em{font-style:normal;color:var(--red)}
-.v-body p{margin:0;color:var(--muted)}
-.suits{display:flex;gap:10px;font-size:20px;margin-top:4px}
-.suits span:nth-child(odd){color:var(--red)}
-
-.cta-card{position:relative;background:var(--cream);color:#1a1210;border-radius:18px;padding:26px 24px;display:flex;flex-direction:column;justify-content:center;gap:10px;transform:rotate(1.5deg);box-shadow:0 18px 40px rgba(0,0,0,.5),inset 0 0 0 6px var(--cream),inset 0 0 0 7px rgba(168,31,24,.35);transition:transform .2s}
-.cta-card:hover{transform:rotate(0) translateY(-6px)}
-.cta-card .idx{position:absolute;font-family:var(--saloon);color:var(--red);font-size:20px;line-height:1}
-.cta-card .tl{top:16px;left:18px}.cta-card .br{bottom:16px;right:18px;transform:rotate(180deg)}
-.cta-card h3{font-size:30px;margin-top:14px}
-.cta-card p{margin:0;color:#4a3a30;font-weight:500}
-.cta-card .btn{align-self:flex-start;margin-top:6px}
-
-/* voucher explainer */
-.pins{position:relative}
-.pin{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:var(--cream);font-weight:900;font-size:17px;line-height:1;box-shadow:0 0 0 3px var(--cream),0 6px 14px rgba(0,0,0,.45);flex:none}
-.pin.gold{background:var(--gold);color:#1a1210}
-.pin.dark{background:#1a1210}
-.pins .pin{position:absolute;translate:-50% -50%;animation:pulse 2.4s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 3px var(--cream),0 0 0 10px rgba(229,51,42,.25),0 6px 14px rgba(0,0,0,.45)}}
-.key{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.key li{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:14px;background:var(--table);border:1px solid var(--line);color:var(--muted);font-size:14.5px;line-height:1.45}
-.key b{display:block;color:var(--cream);font-stretch:90%;font-weight:900;text-transform:uppercase;font-size:16px;margin-bottom:2px}
-
-.vx-pic{margin:0 auto;max-width:900px;width:100%}
-.key.three{grid-template-columns:repeat(3,1fr)}
-.win{max-width:900px;margin:30px auto 0;padding:20px 24px;border-radius:16px;border:1px solid var(--gold);background:linear-gradient(90deg,rgba(214,171,85,.12),transparent);font-size:18px;color:var(--muted)}
-.win b{color:var(--cream)}
-.win b:first-child{color:var(--gold)}
-.vx-pic img{width:100%;height:auto;border-radius:10px;box-shadow:0 30px 70px rgba(0,0,0,.65);display:block}
-
-.vx-pic figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:18px;color:var(--muted);font-size:15px}
-.vx-pic figcaption b{color:var(--cream)}
-.vx-q{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
-.q{display:flex;flex-direction:column;gap:12px;padding:20px;border-radius:18px;background:var(--table);border:1px solid var(--line)}
-.qn{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--red);color:var(--cream);font-weight:900;font-size:20px;box-shadow:0 0 0 4px rgba(229,51,42,.18)}
-.qn.k{background:#1d1714;box-shadow:0 0 0 1px var(--line)}
-.q b{display:block;font-stretch:90%;font-weight:900;text-transform:uppercase;font-size:19px;letter-spacing:-.01em;margin-bottom:4px}
-.q p{margin:0;color:var(--muted);font-size:15px}
-.q p strong{color:var(--cream)}
-.vx-flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin-top:28px}
-.vx-flow span{font-weight:800;font-size:14px;letter-spacing:.04em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1px solid var(--gold);color:var(--cream)}
-.vx-flow i{font-style:normal;color:var(--gold);font-weight:900}
-
-/* the loka haul: voucher + sticker card */
-.haul{background:radial-gradient(60% 50% at 70% 40%,rgba(214,171,85,.10),transparent 70%)}
-.haul-grid{display:flex;flex-direction:column;gap:40px;margin-top:44px}
-.vbox{max-width:880px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:14px}
-.vtabs{display:flex;gap:8px;justify-content:center}
-.vtabs button{font:inherit;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:9px 18px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);cursor:pointer}
-.vtabs button[aria-selected="true"]{background:var(--gold);color:#1a1210}
-.vflip{all:unset;cursor:pointer;display:block;perspective:1600px;width:100%}
-.vflip:focus-visible{outline:3px solid var(--gold);outline-offset:6px;border-radius:6px}
-.vinner{display:grid;transition:transform .7s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
-.vinner img{grid-area:1/1;width:100%;height:auto;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4px;box-shadow:0 30px 70px rgba(0,0,0,.65)}
-.vinner .vb{transform:rotateY(180deg)}
-.vbox.flipped .vinner{transform:rotateY(180deg)}
-.vhint{text-align:center;color:var(--muted);font-size:13px;margin:0}
-.vcap{display:grid;grid-template-columns:1fr 1fr;gap:14px;color:var(--muted);font-size:15px}
-.vcap span{padding:12px 14px;border-left:3px solid var(--red);background:var(--table);border-radius:0 10px 10px 0}
-.vcap b{color:var(--cream)}
-.vcap.b,.vbox.flipped .vcap.f{display:none}
-.vbox.flipped .vcap.b{display:grid}
-.haul .rules{display:grid;grid-template-columns:1fr 1fr}
-.ticket{display:grid;grid-template-columns:150px 1fr;background:var(--cream);color:#1a1210;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.6);transform:rotate(-1.5deg);position:relative}
-.ticket .coupon{position:relative;padding:20px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;border-right:3px dashed rgba(26,18,16,.35)}
-.ticket .coupon .mini{width:62px;aspect-ratio:5/7;border-radius:8px;background:var(--red-deep);border:3px solid var(--cream);outline:1.5px solid rgba(168,31,24,.45);display:grid;place-items:center;font-family:var(--saloon);color:var(--cream);font-size:30px;transform:rotate(-6deg);box-shadow:0 8px 16px rgba(0,0,0,.25);flex:none}
-.ticket .coupon b{font-stretch:85%;font-weight:900;text-transform:uppercase;font-size:15px;line-height:1.05}
-.ticket .coupon small{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6b5546}
-.ticket .tear{position:absolute;right:-13px;top:50%;translate:0 -50%;writing-mode:vertical-rl;font-size:9.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:var(--cream);color:var(--red-deep);padding:6px 1px}
-.ticket .card{padding:20px 22px 18px 30px}
-.ticket .card-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:12px}
-.ticket .card-top b{font-family:var(--saloon);font-size:20px;color:var(--red-deep);font-weight:400}
-.ticket .card-top span{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#6b5546}
-.spots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.spot{display:flex;flex-direction:column;align-items:center;gap:5px}
-.spot i{width:100%;max-width:66px;aspect-ratio:1;border-radius:50%;border:2.5px dashed rgba(26,18,16,.35);display:grid;place-items:center;font-style:normal;font-size:22px;color:rgba(26,18,16,.25)}
-.spot.on i{border:0;background:var(--red);color:var(--cream);box-shadow:inset 0 0 0 3px var(--cream),0 0 0 2px var(--red),0 6px 12px rgba(0,0,0,.2);transform:rotate(-8deg)}
-.spot.on.k i{background:#1a1210;box-shadow:inset 0 0 0 3px var(--cream),0 0 0 2px #1a1210,0 6px 12px rgba(0,0,0,.2)}
-.spot.on.g i{background:var(--gold);color:#1a1210;box-shadow:inset 0 0 0 3px var(--cream),0 0 0 2px var(--gold),0 6px 12px rgba(0,0,0,.2)}
-.spot small{font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#6b5546;text-align:center}
-.spot.fb small,.spot.sp small{color:var(--red-deep)}
-.ticket .card-foot{margin-top:12px;font-size:11.5px;font-weight:700;color:#6b5546;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
-.ticket-cap{display:flex;justify-content:space-between;gap:12px;margin-top:20px;color:var(--muted);font-size:14px;font-weight:600}
-.ticket-cap span::before{content:"✂ ";color:var(--gold)}
-.rules{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px;counter-reset:r}
-.rules li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:16px 18px;border-radius:16px;background:var(--table);border:1px solid var(--line)}
-.rules li::before{counter-increment:r;content:counter(r);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--red);color:var(--cream);font-weight:900;font-size:20px;box-shadow:0 0 0 4px rgba(229,51,42,.18)}
-.rules li:nth-child(even)::before{background:#1d1714;box-shadow:0 0 0 1px var(--line)}
-.rules b{display:block;font-stretch:90%;font-weight:900;text-transform:uppercase;font-size:18px;letter-spacing:-.01em;margin-bottom:2px}
-.rules p{margin:0;color:var(--muted);font-size:15px}
-.rules p strong{color:var(--cream)}
-.mix{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.mix span{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--cream)}
-.mix span em{font-style:normal;color:var(--red)}
-.note{margin-top:28px;padding:16px 18px;border-radius:14px;border:1px dashed var(--gold);color:var(--muted);font-size:15px}
-.note b{color:var(--gold)}
-
-/* how it works */
-.how{background:linear-gradient(180deg,transparent,rgba(229,51,42,.07) 30%,transparent);border-block:1px solid var(--line)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
-.step{padding:26px;border-radius:18px;background:var(--table);border:1px solid var(--line)}
-.step .suit{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--red);color:var(--cream);font-size:22px;margin-bottom:16px;box-shadow:0 0 0 4px rgba(229,51,42,.18)}
-.step:nth-child(2) .suit{background:#1d1714;color:var(--cream);box-shadow:0 0 0 1px var(--line)}
-.step .n{font-family:var(--saloon);color:var(--gold);font-size:14px}
-.step h3{font-size:24px;margin:4px 0 8px;letter-spacing:-.02em}
-.step p{margin:0;color:var(--muted)}
-
-/* join */
-.join-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
-.join-info{position:sticky;top:96px}
-.join-card{width:110px;transform:rotate(-10deg);margin:0 0 18px;filter:drop-shadow(0 16px 24px rgba(0,0,0,.6))}
-.checklist{list-style:none;padding:0;margin:26px 0 0}
-.checklist li{display:flex;gap:14px;padding:13px 0;border-top:1px solid var(--line);font-weight:600;color:var(--cream)}
-.checklist li span{flex:none;width:18px;color:var(--red)}
-.checklist li:nth-child(even) span{color:var(--cream)}
-.form-card{background:var(--table);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
-.form-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px;border-bottom:1px solid var(--line)}
-.form-head b{font-stretch:90%;font-weight:900;text-transform:uppercase;letter-spacing:.04em}
-.form-head .s{display:flex;gap:8px;font-size:16px}.form-head .s i{font-style:normal}.form-head .s i:nth-child(odd){color:var(--red)}
-.form-card .paper{background:var(--cream);margin:14px;border-radius:14px;overflow:hidden}
-.form-card iframe{display:block;width:100%;height:2450px;border:0;background:var(--cream)}
-.form-foot{padding:14px 22px;color:var(--muted);font-size:14px;font-weight:600;border-top:1px solid var(--line)}
-.form-foot a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
-
-/* faq */
-.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
-.faq h2{position:sticky;top:90px}
-details{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;display:flex;gap:16px;align-items:center;padding:20px 0;font-weight:800;font-size:18px}
-summary::-webkit-details-marker{display:none}
-summary .s{flex:none;width:26px;color:var(--red);font-size:18px}
-summary .s.k{color:var(--cream)}
-summary::after{content:"+";margin-left:auto;color:var(--gold);font-size:24px;font-weight:400;transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{margin:0 0 22px 42px;color:var(--muted);max-width:40em}
-
-/* footer */
-footer{border-top:1px solid var(--line);padding-block:70px 40px}
-footer .wrap{display:flex;flex-direction:column;gap:28px}
-footer .big{font-size:clamp(44px,9vw,128px)}
-footer .big span{color:var(--red)}
-footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;color:var(--muted);font-size:14px}
-footer .logos{display:flex;align-items:center;gap:16px}
-footer .logos .x{font-family:var(--saloon);color:var(--gold)}
-footer img.l{height:26px;width:auto}
-footer img.m{height:40px;width:auto}
-
-.mcta{display:none}
-
-@media(max-width:900px){
-  .surprise,.join-grid,.faq .wrap{grid-template-columns:1fr}
-  .join-info,.faq h2{position:static}
-  .steps{grid-template-columns:1fr 1fr}
-  .vx-q{grid-template-columns:1fr 1fr}
-  .key{grid-template-columns:1fr 1fr}
-  .perks-head .signs{display:none}
+*{box-sizing:border-box}
+.err{background:#fff;color:#b3261e;font-weight:600;border-radius:12px;padding:12px 16px;margin-top:18px;display:none}
+.err.on{display:block}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+button.b[disabled]{opacity:.6;cursor:wait}
+.f input.bad{outline-color:#b3261e;background:#ffe3d6}
+.b:focus-visible{outline:3px solid #0d00f1;outline-offset:3px}
+@media(max-width:760px){
+.strip{flex-wrap:wrap}.strip>div{flex:1 1 calc(50% - 8px)!important;margin-top:0!important}
+.galg{grid-template-columns:repeat(2,1fr)!important}.card{padding:28px 20px!important}
+.nl{display:none}
 }
-@media(max-width:640px){
-  nav ul li:not(:last-child){display:none}
-  .deco.b1,.deco.c1,.deco.b2{display:none}
-  .cd{width:66px}.cd b{font-size:28px}
-  .band .wrap{grid-template-columns:1fr auto}
-  .band .ball{grid-row:1/3;grid-column:2;margin-block:-40px}
-  .band b:last-child{text-align:left}
-  .voucher{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr}
-  .vcap{grid-template-columns:1fr}
-  .vbox.flipped .vcap.b{grid-template-columns:1fr}
-  .haul .rules{grid-template-columns:1fr}
-  .vx-q{grid-template-columns:1fr}
-  .key{grid-template-columns:1fr}
-  .pins .pin{width:24px;height:24px;font-size:12px;box-shadow:0 0 0 2px var(--cream),0 4px 8px rgba(0,0,0,.45)}
-  .vx-pic figcaption{flex-direction:column;gap:6px}
-  .vx-flow{flex-direction:column}
-  .vx-flow i{transform:rotate(90deg)}
-  .ticket{grid-template-columns:1fr;transform:none}
-  .ticket .coupon{border-right:0;border-bottom:3px dashed rgba(26,18,16,.35);flex-direction:row;justify-content:flex-start;text-align:left;padding:16px 18px}
-  .ticket .tear{right:auto;left:50%;top:auto;bottom:-10px;translate:-50% 0;writing-mode:horizontal-tb;padding:1px 8px}
-  .ticket .card{padding:22px 16px 16px}
-  .ticket-cap{flex-direction:column;gap:4px}
-  .facedown{border-right:0;border-bottom:2px dashed var(--line)}
-  .v-body{padding:24px 22px}
-  section{padding-block:72px}
-  .form-card .paper{margin:8px}
-  .form-card iframe{height:2800px}
-  .mcta{display:flex;position:fixed;left:16px;right:16px;bottom:14px;z-index:40;transition:opacity .2s,transform .2s}
-  .mcta.off{opacity:0;transform:translateY(20px);pointer-events:none}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-@media(max-width:640px){.key.three{grid-template-columns:1fr}.win{font-size:16px}.pins .pin{width:18px!important;height:18px!important;font-size:10px!important;box-shadow:0 0 0 1.5px var(--cream),0 2px 5px rgba(0,0,0,.45)!important;animation:none!important}}
-</style>
-</head>
-<body>
-
-<div class="ticker" aria-hidden="true"><div class="run">
-  <span>Free entry</span><span>Surprise brand voucher</span><span>Collect 6 stickers · win an electric scooter, MacBook Neo, JBL speaker</span><span>The Loka Haul</span><span>The odds are in your favor</span><span>Black Friday · Nov 26.27.28</span>
-  <span>Free entry</span><span>Surprise brand voucher</span><span>Collect 6 stickers · win an electric scooter, MacBook Neo, JBL speaker</span><span>The Loka Haul</span><span>The odds are in your favor</span><span>Black Friday · Nov 26.27.28</span>
-</div></div>
-
-<nav><div class="wrap">
-  <a class="brand" href="https://mylokamania.com/" aria-label="Lokamania 10 home"><img src="/assets/lm10/logo_line_v2.webp" alt="Lokamania"><img class="nb" src="/assets/lm10/ball_red_v2.webp" alt=""></a>
-  <ul>
-    <li><a href="#voucher">Voucher</a></li>
-    <li><a href="#haul">Stickers</a></li>
-    <li><a href="#faq">FAQ</a></li>
-    <li><a class="btn btn-red sm" href="#join">Join ♦</a></li>
-  </ul>
-</div></nav>
-
-<header class="hero" id="top">
-  <img class="deco b2" src="/assets/lm10/ball_blue_v2.webp" alt="">
-  <img class="deco b1" src="/assets/lm10/ball_red_v2.webp" alt="">
-  <img class="deco c1" src="/assets/lm10/card_v2.webp" alt="">
-  <div class="wrap">
-    <span class="free-tag">Entry is free · always</span>
-    <img class="logo" src="/assets/lm10/logo_stacked_v2.webp" alt="Lokamania">
-    <h1>The Loka <em>Haul</em></h1>
-    <p class="tagline">Free entry for everyone. <b>Sign up for a surprise brand voucher and a chance to win an Electric Scooter, a MacBook Neo and a JBL Speaker.</b></p>
-    <span class="date-chip">November 26.27.28 <b>·</b> <b>Majarrah, Sheikh Zayed</b></span>
-    <div class="ctas">
-      <a class="btn btn-red" href="#join">Deal me in · Claim your haul</a>
-      <a class="btn btn-ghost" href="#voucher">How it works</a>
-    </div>
-    <div class="countdown" id="countdown" aria-label="Countdown to Lokamania 10">
-      <div class="cd" data-suit="♥"><b id="cd-d">--</b><small>days</small></div>
-      <div class="cd k" data-suit="♠"><b id="cd-h">--</b><small>hrs</small></div>
-      <div class="cd" data-suit="♦"><b id="cd-m">--</b><small>min</small></div>
-      <div class="cd k" data-suit="♣"><b id="cd-s">--</b><small>sec</small></div>
-    </div>
-    <div class="cd-label">until doors open · Black Friday weekend</div>
-  </div>
+</style></head><body style="margin:0">
+<div style="color:#0d00f1;font-family:Poppins,Arial,sans-serif;min-width:320px;background:#f7f0e3">
+<div id="top" style="background:#0d00f1;color:#fff;position:relative">
+<nav style="max-width:1180px;margin:0 auto;padding:18px 24px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;box-sizing:border-box">
+<a href="/"><img src="/assets/sponsors/logo.png" alt="Lokamania" style="display:block;height:54px;width:auto"></a>
+<div style="display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center"><a class="nl" href="/">Lokamania home</a><a class="b gold" href="#signup" style="padding:10px 22px;font-size:15px">Sign up</a></div>
+</nav>
+<header style="max-width:900px;margin:0 auto;padding:40px 24px 120px;text-align:center;box-sizing:border-box">
+<p class="eb" style="color:#ec693d">Attendees</p>
+<h1 class="h" style="margin:0 0 20px;font-size:clamp(38px,5.2vw,72px);color:#fff">Come to Lokamania</h1>
+<p style="margin:0 auto;font-size:18px;line-height:1.7;max-width:36em;color:#fff">Egypt's local brands, live and in person. Leave your details and we'll keep you in the loop.</p>
 </header>
+<svg aria-hidden="true" viewBox="0 0 1440 40" preserveAspectRatio="none" style="position:absolute;bottom:-1px;left:0;width:100%;height:40px;display:block"><path d="M0 20 Q96 -4 192 20 T384 20 T576 20 T768 20 T960 20 T1152 20 T1344 20 T1536 20 V40 H0 Z" fill="#f7f0e3"></path></svg>
+</div>
+<section style="max-width:1180px;margin:-48px auto 0;padding:0 24px 24px;position:relative;box-sizing:border-box"><div class="strip" style="display:flex;gap:16px;align-items:flex-start"><div style="flex:1 1 0;min-width:0;position:relative;margin-top:0px"><img loading="lazy" src="/assets/shoppers/strip-1.jpg" alt="Lokamania shoppers" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;box-shadow:0 14px 30px rgba(0,0,40,.35)"></div><div style="flex:1 1 0;min-width:0;position:relative;margin-top:36px"><img loading="lazy" src="/assets/shoppers/strip-2.jpg" alt="Lokamania shoppers" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;box-shadow:0 14px 30px rgba(0,0,40,.35)"></div><div style="flex:1 1 0;min-width:0;position:relative;margin-top:0px"><img loading="lazy" src="/assets/shoppers/strip-3.jpg" alt="Lokamania shoppers" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;box-shadow:0 14px 30px rgba(0,0,40,.35)"></div><div style="flex:1 1 0;min-width:0;position:relative;margin-top:36px"><img loading="lazy" src="/assets/shoppers/strip-4.jpg" alt="Lokamania shoppers" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;box-shadow:0 14px 30px rgba(0,0,40,.35)"></div></div></section>
+<section style="max-width:1180px;margin:0 auto;padding:20px 24px 0;box-sizing:border-box">
+<h2 class="h" style="font-size:clamp(30px,3.6vw,48px);margin:0 0 24px;text-align:center">What to expect</h2>
+<div style="display:flex;flex-wrap:wrap;gap:20px"><div style="flex:1 1 260px;background:#f8e6cd;border:2px solid rgba(13,0,241,.18);border-radius:24px;padding:32px 28px;box-sizing:border-box"><div class="h" style="font-size:50px;color:#ec693d;margin-bottom:10px">01</div><div class="h" style="font-size:24px;margin-bottom:10px">Discover</div><p style="margin:0;line-height:1.65;font-size:15px">Fashion, beauty, food, home and more from Egypt's local brands, all in one place.</p></div><div style="flex:1 1 260px;background:#f8e6cd;border:2px solid rgba(13,0,241,.18);border-radius:24px;padding:32px 28px;box-sizing:border-box"><div class="h" style="font-size:50px;color:#ec693d;margin-bottom:10px">02</div><div class="h" style="font-size:24px;margin-bottom:10px">Meet</div><p style="margin:0;line-height:1.65;font-size:15px">Talk to the people behind the brands you follow and find new names to love.</p></div><div style="flex:1 1 260px;background:#f8e6cd;border:2px solid rgba(13,0,241,.18);border-radius:24px;padding:32px 28px;box-sizing:border-box"><div class="h" style="font-size:50px;color:#ec693d;margin-bottom:10px">03</div><div class="h" style="font-size:24px;margin-bottom:10px">Shop</div><p style="margin:0;line-height:1.65;font-size:15px">Try, buy and experience local brands in person.</p></div></div></section>
+<section id="signup" style="max-width:760px;margin:72px auto 0;padding:0 24px;box-sizing:border-box">
+<div class="card"><h2 class="h" style="font-size:34px;margin:0 0 6px">Stay in the loop</h2><p style="margin:0 0 24px">It takes a minute. Leave your details and we'll keep you updated about Lokamania.</p>
+<form id="sf" novalidate>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
+<div class="f"><label for="name">Full name <i>*</i></label><input id="name" maxlength="120" autocomplete="name" placeholder="First and last name"></div>
+<div class="f"><label for="phone">Phone / WhatsApp <i>*</i></label><input id="phone" type="tel" maxlength="40" autocomplete="tel" placeholder="01x xxxx xxxx"></div>
+<div class="f" style="grid-column:1/-1"><label for="email">Email <i>*</i></label><input id="email" type="email" maxlength="160" autocomplete="email" placeholder="you@email.com"></div>
+</div>
+<div class="hp" aria-hidden="true"><label>Leave this empty <input id="website_url" tabindex="-1" autocomplete="off"></label></div>
+<label style="display:flex;gap:12px;margin-top:22px;font-size:15px;line-height:1.5"><input type="checkbox" id="consent" style="width:20px;height:20px;flex:none"> I agree that Lokamania may contact me with event updates.</label>
+<div class="err" id="err" role="alert"></div>
+<div style="margin-top:26px"><button class="b red" id="go" type="submit">Sign up</button></div>
+</form></div></section>
+<section style="max-width:1180px;margin:80px auto 0;padding:0 24px;box-sizing:border-box"><h2 class="h" style="font-size:clamp(30px,3.6vw,48px);margin:0 0 8px;text-align:center">Lokamania, live.</h2><p style="margin:0 0 28px;text-align:center;font-size:17px">Shoppers at the last editions.</p><div class="galg" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px"><img loading="lazy" src="/assets/shoppers/gal-1.jpg" alt="Lokamania shoppers" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 12px 26px rgba(0,0,40,.25)"><img loading="lazy" src="/assets/shoppers/gal-2.jpg" alt="Lokamania shoppers" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 12px 26px rgba(0,0,40,.25)"><img loading="lazy" src="/assets/shoppers/gal-3.jpg" alt="Lokamania shoppers" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 12px 26px rgba(0,0,40,.25)"><img loading="lazy" src="/assets/shoppers/gal-4.jpg" alt="Lokamania shoppers" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 12px 26px rgba(0,0,40,.25)"><img loading="lazy" src="/assets/shoppers/gal-5.jpg" alt="Lokamania shoppers" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 12px 26px rgba(0,0,40,.25)"><img loading="lazy" src="/assets/shoppers/gal-6.jpg" alt="Lokamania shoppers" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 12px 26px rgba(0,0,40,.25)"><img loading="lazy" src="/assets/shoppers/gal-7.jpg" alt="Lokamania shoppers" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 12px 26px rgba(0,0,40,.25)"><img loading="lazy" src="/assets/shoppers/gal-8.jpg" alt="Lokamania shoppers" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 12px 26px rgba(0,0,40,.25)"></div></section>
 
-<div class="band"><div class="wrap">
-  <div class="venue"><img src="/assets/lm10/majarrah.webp" alt="Majarrah"></div>
-  <img class="ball" src="/assets/lm10/ball_red_v2.webp" alt="">
-  <b>November<br>26.27.28</b>
-</div></div>
-
-<section class="perks" id="voucher">
-  <div class="wrap">
-    <div class="subhead" style="margin-top:0"><span class="tag-plus">1</span><p class="eyebrow" style="margin:0">Your voucher</p></div>
-    <h2>A surprise <em>discount.</em></h2>
-    <figure class="vx-pic" style="margin-top:36px">
-      <div class="pins">
-        <img src="/assets/lm10/voucher_front.webp" alt="Front of the Lokamania 10 voucher: a tear-off stub on the left with the brand logo and offer, and the Loka Haul ticket on the right." width="1894" height="756" loading="lazy">
-        <span class="pin" style="left:15.5%;top:30%">1</span>
-        <span class="pin" style="left:15.5%;top:87%">2</span>
-        <span class="pin gold" style="left:29.9%;top:50%">3</span>
-        <span class="pin dark" style="left:91.5%;top:16%">4</span>
-      </div>
-      <ol class="key">
-        <li><span class="pin">1</span><div><b>The brand</b>A surprise. You find out when you pick it up at the Lokamania booth.</div></li>
-        <li><span class="pin">2</span><div><b>The discount</b>EGP 100 or 200 off, or 20% or 30% off, on top of Black Friday prices.</div></li>
-        <li><span class="pin gold">3</span><div><b>Using it</b>Pay at that brand's booth. They tear off the stub and keep it.</div></li>
-        <li><span class="pin dark">4</span><div><b>Keep this part</b>Turn it over: it's your sticker card.</div></li>
-      </ol>
-    </figure>
-  </div>
-</section>
-
-<section class="haul" id="haul">
-  <div class="wrap">
-    <div class="subhead" style="margin-top:0"><span class="tag-plus">2</span><p class="eyebrow" style="margin:0">Your sticker card</p></div>
-    <h2>Collect 6. <em>Win big.</em></h2>
-    <figure class="vx-pic vback" style="margin-top:36px">
-      <div class="pins">
-        <img src="/assets/lm10/voucher_back.webp" alt="Back of the voucher: six sticker spots, brand 1 to 4, F&amp;B and sponsor." width="2841" height="1134" loading="lazy">
-        <span class="pin" style="left:9.3%;top:34%">1</span>
-        <span class="pin gold" style="left:52%;top:34%">2</span>
-        <span class="pin dark" style="left:65%;top:24%">3</span>
-      </div>
-      <ol class="key three">
-        <li><span class="pin">1</span><div><b>4 brands</b>Buy anything at 4 different brands and get each one's sticker.</div></li>
-        <li><span class="pin gold">2</span><div><b>1 food &amp; drink</b>Buy anything to eat or drink.</div></li>
-        <li><span class="pin dark">3</span><div><b>1 sponsor</b>Buy from our sponsor.</div></li>
-      </ol>
-    </figure>
-    <div class="win"><b>Full card?</b> Hand it in at the Lokamania booth. We draw <b>multiple winners</b> on November 28 for <b>an Electric Scooter, a MacBook Neo and a JBL Speaker</b>.</div>
-  </div>
-</section>
-
-<section class="join" id="join">
-  <div class="wrap join-grid">
-    <div class="join-info">
-      <img class="join-card" src="/assets/lm10/card_v2.webp" alt="" aria-hidden="true">
-      <p class="eyebrow">Sign up</p>
-      <h2>Take your <em>seat.</em></h2>
-      <ul class="checklist">
-        <li><span>♥</span>Free, takes a minute</li>
-        <li><span>♠</span>Pick up your voucher at the Lokamania booth with your name and phone number</li>
-        <li><span>♦</span>One voucher per person, while they last</li>
-      </ul>
-      <div class="ctas" style="justify-content:flex-start;margin-top:22px"><a class="btn btn-ghost sm" href="https://whatsapp.com/channel/0029Vb9Ic9jEquiPJsH7oH0G" target="_blank" rel="noopener">Join the WhatsApp channel 💬</a></div>
-    </div>
-    <div class="form-card">
-      <div class="form-head"><b>The Loka Haul sign-up</b><div class="s" aria-hidden="true"><i>♥</i><i>♠</i><i>♦</i><i>♣</i></div></div>
-      <div class="paper"><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdoCDwhO_975H1tPS3I0oTV6SNQI0MnGBCj0XWYLgu8ntWDsA/viewform?embedded=true" title="The Loka Haul sign-up form" loading="lazy">Loading…</iframe></div>
-      <div class="form-foot">Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdoCDwhO_975H1tPS3I0oTV6SNQI0MnGBCj0XWYLgu8ntWDsA/viewform" target="_blank" rel="noopener">Open it in a new tab →</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="faq" id="faq">
-  <div class="wrap">
-    <div>
-      <p class="eyebrow">Questions</p>
-      <h2>House <em>rules.</em></h2>
-    </div>
-    <div>
-      <details open><summary><span class="s">♥</span>Do I need to sign up to get in?</summary><p>No. Entry is free for everyone, all three days.</p></details>
-      <details><summary><span class="s k">♠</span>Do I need the voucher to get stickers?</summary><p>No. Any purchase earns a sticker.</p></details>
-      <details><summary><span class="s">♦</span>What if vouchers run out?</summary><p>Vouchers are limited, so come early. You can still try your luck at our booth for goodies.</p></details>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <h2 class="big">The odds are <span>in your favor.</span></h2>
-    <div class="row">
-      <div class="logos"><img class="l" src="/assets/lm10/logo_line_v2.webp" alt="Lokamania"><span class="x">at</span><img class="m" src="/assets/lm10/majarrah.webp" alt="Majarrah"></div>
-      <span>© Lokamania 2026</span>
-    </div>
-    <div class="row"><span>The 10th Edition · Black Friday · November 26.27.28 · Majarrah, Sheikh Zayed</span></div>
-  </div>
+<footer style="position:relative;margin-top:60px;color:#fff">
+<svg aria-hidden="true" viewBox="0 0 1440 160" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;display:block"><path d="M0 28 Q96 4 192 28 T384 28 T576 28 T768 28 T960 28 T1152 28 T1344 28 T1536 28 V160 H0 Z" fill="#0d00f1"></path></svg>
+<div style="position:relative;max-width:1180px;margin:0 auto;padding:92px 24px 36px;display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:center;align-items:center;font-weight:700;font-size:20px;box-sizing:border-box"><a href="https://instagram.com/_lokamania" rel="noopener">@_lokamania</a><a href="mailto:connect@mylokamania.com">connect@mylokamania.com</a><a href="/">mylokamania.com</a></div>
 </footer>
-
-<a class="btn btn-red mcta" id="mcta" href="#join">Claim your Loka Haul ♦</a>
+</div>
 
 <script>
-// countdown to 26 Nov 2026, Cairo time (UTC+2)
-const target=new Date("2026-11-26T12:00:00+02:00").getTime();
-const pad=n=>String(n).padStart(2,"0");
-function tick(){
-  let s=Math.max(0,Math.floor((target-Date.now())/1000));
-  if(s===0){document.getElementById("countdown").style.display="none";document.querySelector(".cd-label").textContent="Doors are open · come through ♦";return}
-  document.getElementById("cd-d").textContent=Math.floor(s/86400);
-  document.getElementById("cd-h").textContent=pad(Math.floor(s%86400/3600));
-  document.getElementById("cd-m").textContent=pad(Math.floor(s%3600/60));
-  document.getElementById("cd-s").textContent=pad(s%60);
-}
-tick();setInterval(tick,1000);
-
-// hide the floating mobile button while the hero buttons or the form are on screen
-const mcta=document.getElementById("mcta");
-const ha=document.querySelector(".hero .ctas"),jn=document.getElementById("join");
-ha.dataset.k="hero";jn.dataset.k="join";
-const seen={hero:true,join:false};
-const io=new IntersectionObserver(es=>{es.forEach(e=>seen[e.target.dataset.k]=e.isIntersecting);mcta.classList.toggle("off",seen.hero||seen.join)},{threshold:0});
-mcta.classList.add("off");io.observe(ha);io.observe(jn);
-
+(function(){
+var f=document.getElementById('sf'),err=document.getElementById('err'),go=document.getElementById('go');
+var label={name:'Full name',phone:'Phone / WhatsApp',email:'Email'};
+function show(m){err.textContent=m;err.className='err on'}
+f.addEventListener('submit',function(e){
+ e.preventDefault();err.className='err';
+ document.querySelectorAll('.bad').forEach(function(x){x.classList.remove('bad')});
+ var d={},bad=null;
+ ['name','phone','email'].forEach(function(k){d[k]=document.getElementById(k).value.trim()});
+ ['name','phone','email'].some(function(k){if(!d[k]){bad=k;show('Please fill in: '+label[k]+'.');return true}});
+ if(!bad&&!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(d.email)){bad='email';show('Please enter a valid email address.')}
+ if(!bad&&d.phone.replace(/\D/g,'').length<7){bad='phone';show('Please enter a valid phone / WhatsApp number.')}
+ if(!bad&&!document.getElementById('consent').checked){show('Please tick the box so we can contact you.');return}
+ if(bad){var el=document.getElementById(bad);el.classList.add('bad');el.focus();return}
+ d.consent=true;d.website_url=document.getElementById('website_url').value;
+ go.disabled=true;
+ fetch('/pass/api/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+ .then(function(r){return r.json().catch(function(){return{ok:false}})})
+ .then(function(j){if(j.ok){location.href='/pass/thank-you'}else{show(j.error||'Something went wrong. Please try again, or email connect@mylokamania.com.');go.disabled=false}})
+ .catch(function(){show('We could not reach the server. Please check your connection and try again, or email connect@mylokamania.com.');go.disabled=false});
+});
+})();
 </script>
-</body>
-</html>
+</body></html>

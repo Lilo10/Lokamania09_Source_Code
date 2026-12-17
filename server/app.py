@@ -147,6 +147,10 @@ app.register_blueprint(create_sponsors_blueprint(PROJECT_ROOT, DATABASE_PATH))
 from team import create_team_blueprint  # noqa: E402
 app.register_blueprint(create_team_blueprint(PROJECT_ROOT, DATABASE_PATH))
 
+# Shopper sign-ups at /pass (page is served below). Own database and Google Sheet; see shoppers.py.
+from shoppers import create_shoppers_blueprint  # noqa: E402
+app.register_blueprint(create_shoppers_blueprint(PROJECT_ROOT, DATABASE_PATH))
+
 
 def _backup_loop():
     """Copy the database once a day; keep 30 days of copies."""
