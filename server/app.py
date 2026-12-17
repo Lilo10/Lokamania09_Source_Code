@@ -151,6 +151,10 @@ app.register_blueprint(create_team_blueprint(PROJECT_ROOT, DATABASE_PATH))
 from shoppers import create_shoppers_blueprint  # noqa: E402
 app.register_blueprint(create_shoppers_blueprint(PROJECT_ROOT, DATABASE_PATH))
 
+# Brand applications at /brand_applications (page, form API, thank-you). Own database and Google Sheet; see brands.py.
+from brands import create_brands_blueprint  # noqa: E402
+app.register_blueprint(create_brands_blueprint(PROJECT_ROOT, DATABASE_PATH))
+
 
 def _backup_loop():
     """Copy the database once a day; keep 30 days of copies."""
