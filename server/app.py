@@ -28,7 +28,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from flask import Flask, Response, abort, jsonify, request, send_from_directory
+from flask import Flask, Response, abort, jsonify, redirect, request, send_from_directory
 
 import lm10_config as cfg
 from db import Database, find_duplicates
@@ -346,18 +346,33 @@ def _index_page():
     return Response(html, mimetype="text/html")
 
 
-@app.get("/")
-def index():
+def _home_page():
+    return Response((PROJECT_ROOT / "home.html").read_text(encoding="utf-8"), mimetype="text/html")
+
+
+def _gated(render):
+    """Maintenance-mode / preview-key gate, shared by the home page and the brand application page."""
     key = request.args.get("preview", "")
     if MAINTENANCE_MODE:
         if PREVIEW_KEY and key and secrets.compare_digest(key, PREVIEW_KEY):
-            resp = _index_page()
+            resp = render()
             resp.set_cookie(PREVIEW_COOKIE, PREVIEW_KEY, max_age=12 * 3600,
                             httponly=True, samesite="Lax", secure=request.is_secure)
             return resp
         if not _has_preview():
             return send_from_directory(PROJECT_ROOT, "hold.html")
-    return _index_page()
+    return render()
+
+
+@app.get("/")
+def index():
+    return _gated(_home_page)
+
+
+@app.get("/brand-applications")
+@app.get("/brand-applications/")
+def brand_applications_dash():
+    return redirect("/brand_applications", code=301)
 
 
 @app.get("/admin")

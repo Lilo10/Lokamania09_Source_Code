@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lokamania | Egypt's local brands, live and in person</title>
+<meta name="description" content="A one of a kind marketplace bringing Egypt's most exciting local brands together. Discover new names, meet the people behind them, and experience the best of local shopping.">
+<meta property="og:title" content="Lokamania"><meta property="og:description" content="Egypt's local brands, live and in person.">
+<link rel="icon" href="/assets/lm10/favicon.png"><link rel="apple-touch-icon" href="/assets/lm10/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Bowlby+One&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f0e3}
+a{color:inherit;text-decoration:none}
+.pg{--bl:#0d00f1;--or:#ec693d;--cr:#f7f0e3;--wh:#fff;color:var(--bl);font-family:Poppins,Arial,sans-serif;background:var(--cr);min-width:320px;overflow:hidden;position:relative}
+.d{font-family:'Bowlby One',Arial,sans-serif;font-weight:400;text-transform:uppercase;line-height:.98;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;position:relative}
+.eb{font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px;color:var(--or)}
+.brush{display:block;width:100%;height:20px}
+.btn{display:inline-flex;align-items:center;gap:14px;font:700 17px Poppins,Arial,sans-serif;padding:16px 30px;border-radius:999px;border:0;cursor:pointer;transition:transform .25s ease,background .25s ease,color .25s ease}
+.btn.or{background:var(--or);color:var(--wh)}.btn.or:hover{background:var(--wh);color:var(--bl);transform:translateY(-2px)}
+.btn svg{width:26px;height:20px;transition:transform .25s}.btn:hover svg{transform:translateX(5px)}
+.nl{font-weight:600;font-size:15px;color:var(--wh);transition:color .2s}.nl:hover{color:var(--or)}
+.hero{background:var(--bl);color:var(--wh);position:relative;padding-bottom:150px}
+.nav{display:flex;align-items:center;justify-content:space-between;padding-top:20px}
+.nav .lk{display:flex;align-items:center;gap:30px}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) 500px;gap:20px;align-items:start;padding-top:30px}
+.ht{padding-top:40px;position:relative}
+.ht h1{font-size:clamp(44px,5vw,72px);transform:rotate(-2.5deg);transform-origin:left;color:var(--cr)}
+.ht .u{width:min(70%,430px);margin:8px 0 0 30px;transform:rotate(-2.5deg)}
+.tag{font-size:clamp(20px,2.2vw,30px);font-weight:500;line-height:1.3;max-width:15em;margin:44px 0 0 34px}
+.burst{position:absolute;left:-90px;top:330px;width:150px;height:150px}
+.arr{position:absolute;left:330px;top:400px;width:70px}
+.col{position:relative;height:500px}
+.po{position:absolute;margin:0;background:#fff;padding:9px 9px 9px;box-shadow:0 18px 30px -12px rgba(0,0,40,.55);transition:transform .35s}
+.po img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.po:hover{transform:rotate(0) scale(1.03)!important;z-index:9}
+.po.a{left:20px;top:0;width:190px;transform:rotate(-3deg);z-index:2}
+.po.b{left:235px;top:10px;width:205px;transform:rotate(3deg)}
+.po.c{left:0;top:185px;width:210px;transform:rotate(-5deg);z-index:3}
+.po.d{left:225px;top:200px;width:245px;transform:rotate(2deg);z-index:4}
+.tp{position:absolute;width:90px;height:26px;background:var(--or);z-index:6;opacity:.95}
+.tp.t1{left:20px;top:-6px;transform:rotate(-14deg)}.tp.t2{left:390px;top:370px;transform:rotate(-10deg)}
+.sk{position:absolute;right:-6px;top:120px;width:50px;z-index:6}
+.wv{position:absolute;left:0;bottom:-1px;width:100%;height:130px;display:block}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);padding-top:30px;position:relative}
+.stat{text-align:center;padding:4px 10px;border-left:2px solid var(--or)}
+.stat:first-child{border-left:0}
+.stat .n{font:400 clamp(40px,5vw,72px)/1 'Bowlby One',Arial,sans-serif;letter-spacing:-.01em}
+.stat .l{font-weight:600;font-size:clamp(15px,1.5vw,20px);margin-top:10px}
+.tick{position:absolute;left:30px;top:6px;width:44px}
+.ways{padding-top:90px;text-align:center}
+.ways h2{font-size:clamp(40px,5.4vw,76px);display:inline-block}
+.ways .u{width:min(55%,420px);margin:6px auto 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:70px;text-align:left}
+.cd{position:relative;background:#f8e6cd;padding:34px 30px 56px;border-radius:14px 46px 14px 14px;transition:transform .35s;min-height:300px}
+.cd:nth-child(1){transform:rotate(-2deg)}.cd:nth-child(2){transform:rotate(-1deg);margin-top:-6px}.cd:nth-child(3){transform:rotate(2deg);margin-top:-22px;background:var(--or);color:var(--wh);border-radius:46px 14px 14px 14px}
+.cd:hover{transform:rotate(0) translateY(-6px)}
+.cd .no{font-weight:800;font-size:22px;color:var(--or)}
+.cd:nth-child(3) .no{color:var(--wh)}
+.cd h3{font-size:clamp(26px,2.9vw,40px);margin:8px 0 18px}
+.cd p{margin:0;font-size:17px;line-height:1.5;font-weight:500}
+.cd .bar{position:absolute;left:-4px;right:12px;bottom:-4px;height:28px;background:var(--or);border-radius:4px 4px 16px 16px;transform:rotate(-1.2deg)}
+.cd:nth-child(3) .bar{display:none}
+.cd .tk{position:absolute;right:30px;top:-24px;width:40px}
+.fm{background:var(--bl);color:var(--wh);position:relative;margin-top:110px;padding:150px 0 150px}
+.fm .wt{position:absolute;left:0;top:-1px;width:100%;height:110px}
+.fm .wb{position:absolute;left:0;bottom:-1px;width:100%;height:110px}
+.eg{display:grid;grid-template-columns:minmax(0,4fr) 2px minmax(0,7fr);gap:50px;align-items:start}
+.eg h2{font-size:clamp(38px,4.6vw,64px);color:var(--wh)}
+.eg .u{width:80%;margin-top:6px}
+.eg .cp{font-size:18px;line-height:1.55;margin:30px 0 0;max-width:20em}
+.vd{background:rgba(255,255,255,.85);align-self:stretch;min-height:300px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 22px}
+.f label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.f label i{color:var(--or);font-style:normal}
+.f input,.f select,.f textarea{width:100%;font:500 16px Poppins,Arial,sans-serif;color:var(--bl);background:var(--cr);border:0;border-radius:12px;padding:14px 16px;outline:2px solid transparent;transition:outline-color .2s}
+.f input:focus,.f select:focus,.f textarea:focus{outline-color:var(--or)}
+.f textarea{min-height:100px;resize:vertical}
+.f input::placeholder,.f textarea::placeholder{color:rgba(13,0,241,.5)}
+.cons{display:flex;gap:12px;margin-top:22px;font-size:15px;align-items:center}
+.cons input{width:20px;height:20px;accent-color:var(--or)}
+.gal{padding-top:120px}
+.gal h2{font-size:clamp(40px,5.4vw,76px)}
+.gal .gs{margin:16px 0 40px;font-size:17px;line-height:1.6}
+.gg{column-count:3;column-gap:18px}
+.gi{display:block;width:100%;height:auto;margin:0 0 18px;border-radius:12px;break-inside:avoid;transition:transform .35s}
+.gi:hover{transform:scale(1.015)}
+.ft{background:var(--bl);color:var(--cr);position:relative;margin-top:140px;padding:120px 0 44px}
+.hero .burst{left:-80px;top:-10px;width:110px;height:110px}
+.ft .wt{position:absolute;left:0;top:-1px;width:100%;height:110px}
+.big{font-size:clamp(34px,5vw,72px);margin:0 0 40px}.big b{color:var(--or);font-weight:400}
+.fg2{display:flex;flex-wrap:wrap;gap:30px 60px;align-items:center;justify-content:space-between}
+.fg2 .links{display:flex;flex-wrap:wrap;gap:12px 36px;font-weight:600;font-size:16px}
+@media(max-width:980px){
+.hero{padding-bottom:120px}
+.hg{grid-template-columns:1fr}.ht{padding-top:10px}.burst,.arr{display:none}.tag{margin-left:0}.ht .u{margin-left:0}
+.col{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.po,.po.a,.po.b,.po.c,.po.d{position:relative;left:auto;top:auto;width:auto}.tp,.sk{display:none}
+.stats{grid-template-columns:1fr 1fr;gap:26px 0}.stat:nth-child(3){border-left:0}
+.cards{grid-template-columns:1fr;gap:34px}.cd:nth-child(n){margin-top:0}
+.eg{grid-template-columns:1fr}.vd{display:none}
+.gg{column-count:2}.wrap{padding-left:20px;padding-right:20px}.nav .lk .nl{display:none}
+}
+
+.hero .lg{display:block;height:auto;width:min(100%,520px);transform:rotate(-2deg);margin:0 0 6px -10px}
+.ht p.lead{font-size:clamp(18px,1.7vw,22px);line-height:1.6;max-width:30em;margin:26px 0 0;font-weight:500}
+.ht h2.sub{font-size:clamp(22px,2.8vw,36px);color:var(--cr);transform:rotate(-1.5deg);transform-origin:left;margin:28px 0 0}
+.btn.ol{background:transparent;color:var(--bl);box-shadow:inset 0 0 0 3px var(--bl)}.btn.ol:hover{background:var(--bl);color:var(--wh)}
+.btn.bl{background:var(--bl);color:var(--wh)}.btn.bl:hover{background:var(--or)}
+.btn.wh{background:var(--wh);color:var(--bl)}.btn.wh:hover{background:var(--cr)}
+.jn{padding-top:90px;text-align:center}
+.jn h2{font-size:clamp(34px,4.6vw,64px)}
+.jn .u{width:min(55%,420px);margin:6px auto 0}
+.jn .sb{margin:0 0 14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--or)}
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:64px;text-align:left}
+.pc{position:relative;border-radius:14px 46px 14px 14px;padding:36px 30px 40px;min-height:330px;display:flex;flex-direction:column;transition:transform .35s}
+.pc:nth-child(1){transform:rotate(-2deg);background:var(--or);color:var(--wh)}
+.pc:nth-child(2){transform:rotate(-.5deg);margin-top:-6px;background:#f8e6cd}
+.pc:nth-child(3){transform:rotate(2deg);margin-top:-20px;background:var(--bl);color:var(--wh);border-radius:46px 14px 14px 14px}
+.pc:hover{transform:rotate(0) translateY(-6px)}
+.pc .who{font:400 clamp(30px,3.2vw,44px)/1 'Bowlby One',Arial,sans-serif;text-transform:uppercase;margin:0 0 16px}
+.pc h3{font-size:19px;font-weight:700;margin:0 0 10px}
+.pc p{margin:0 0 26px;font-size:17px;line-height:1.55;font-weight:500;flex:1}
+.pc .btn{align-self:flex-start}
+.ab{padding-top:110px}
+.ab .hd{text-align:center;margin-bottom:50px}
+.ab h2{font-size:clamp(34px,4.6vw,64px)}
+.ab .u{width:min(50%,380px);margin:6px auto 0}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.tri>div{padding:6px 32px}.tri>div+div{border-left:2px solid var(--or)}
+.tri .nn{font:400 64px/1 'Bowlby One',Arial,sans-serif;color:var(--or);margin-bottom:14px}
+.tri .k{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin:0 0 8px}
+.tri h3{font:400 clamp(22px,2.2vw,28px)/1.1 'Bowlby One',Arial,sans-serif;text-transform:uppercase;margin:0 0 12px}
+.tri p{margin:0;font-size:16px;line-height:1.65;font-weight:500}
+.gl{padding-top:110px}
+.gl .hd{text-align:center;margin-bottom:28px}
+.gl h2{font-size:clamp(34px,4.6vw,64px)}
+.gl .gs{margin:14px 0 0;font-size:18px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:30px}
+.tab{cursor:pointer;font:700 15px Poppins,Arial,sans-serif;min-height:44px;padding:10px 22px;border-radius:999px;border:3px solid var(--bl);background:transparent;color:var(--bl)}
+.tab.on{background:var(--bl);color:var(--wh)}
+.trk{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 32px 20px;scrollbar-width:thin;scrollbar-color:var(--or) transparent}
+.trk figure{flex:0 0 min(400px,80%);scroll-snap-align:start;margin:0;position:relative}
+.trk img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;display:block}
+.trk figcaption{position:absolute;left:14px;bottom:14px;background:var(--or);color:var(--wh);padding:7px 14px;border-radius:999px;font-weight:600;font-size:14px}
+.sw{text-align:center;font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin:6px 0 0}
+.ftl{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+@media(max-width:980px){
+.paths{grid-template-columns:1fr;gap:34px}.pc:nth-child(n){margin-top:0}
+.tri{grid-template-columns:1fr;gap:34px}.tri>div+div{border-left:0;border-top:2px solid var(--or);padding-top:28px}
+.hero .lg{margin-left:0}
+}
+.pc.team{grid-column:1/-1;background:#fff;min-height:0;flex-direction:row;align-items:center;justify-content:space-between;gap:40px;margin-top:0;transform:rotate(-.6deg);border-radius:14px 14px 46px 14px;padding:44px 50px;overflow:visible}
+.pc.team .tx{flex:1}
+.pc.team .tx p:not(.who){margin:0 0 26px;max-width:30em;flex:none}
+.pc.team .tx .btn{align-self:flex-start}
+.tcl{position:relative;width:430px;height:300px;flex:none}
+.tbu{position:absolute;left:150px;top:-8px;width:230px;height:230px;opacity:.95}
+.pp{position:absolute;margin:0;background:#fff;padding:8px;box-shadow:0 14px 26px -10px rgba(0,0,40,.55),0 0 0 1px rgba(13,0,241,.12);transition:transform .35s}
+.pp img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.pp.a{left:0;top:46px;width:290px;transform:rotate(-4deg);z-index:2}
+.pp.a img{aspect-ratio:8/7}
+.pp.b{left:250px;top:0;width:180px;transform:rotate(5deg);z-index:3}
+.pp.b img{object-position:50% 38%}
+.pc.team:hover .pp.a{transform:rotate(-1.5deg) translateY(-4px)}.pc.team:hover .pp.b{transform:rotate(2deg) translateY(-6px)}
+.ttp{position:absolute;width:70px;height:22px;background:var(--bl);opacity:.9;z-index:6}
+.ttp.t1{left:110px;top:34px;transform:rotate(-8deg)}.ttp.t2{left:310px;top:-6px;transform:rotate(14deg)}
+.tsk{position:absolute;right:-18px;top:-22px;width:50px;z-index:6}
+@media(max-width:980px){.pc.team{flex-direction:column;align-items:stretch;padding:36px 30px 40px;gap:34px}.tcl{width:100%;max-width:400px;height:auto;display:grid;grid-template-columns:1.5fr 1fr;gap:12px;align-self:center;align-items:center}.pp,.pp.a,.pp.b{position:relative;left:auto;top:auto;width:auto}.tbu,.ttp,.tsk{display:none}}
+.tm .tq{font:400 clamp(26px,3.4vw,44px)/1 'Bowlby One',Arial,sans-serif;text-transform:uppercase;color:var(--bl);margin:0 0 8px;transform:rotate(-1.5deg)}
+.tm .tq b{color:var(--or);font-weight:400}
+.tm .ts{font-weight:600;font-size:18px;margin:0 0 26px}
+.tm .tb{position:relative;display:inline-block}
+.tm .btn.go{background:var(--or);color:var(--wh);font-size:clamp(18px,2vw,24px);padding:22px 44px;box-shadow:0 8px 0 var(--bl);animation:wig 2.6s ease-in-out infinite;transform-origin:center}
+.tm .btn.go:hover{background:var(--bl);color:var(--wh);box-shadow:0 8px 0 var(--or);animation:none;transform:translateY(-3px) scale(1.04)}
+.tm .sp{position:absolute;width:44px;pointer-events:none}
+.tm .sp.l{left:-52px;top:-30px;transform:rotate(-20deg)}
+.tm .sp.r{right:-50px;bottom:-26px;transform:rotate(160deg)}
+@keyframes wig{0%,60%,100%{transform:rotate(0)}66%{transform:rotate(-2.5deg) scale(1.03)}74%{transform:rotate(2.5deg) scale(1.03)}82%{transform:rotate(-1.5deg)}90%{transform:rotate(1deg)}}
+@media(prefers-reduced-motion:reduce){.tm .btn.go{animation:none}}
+</style></head><body>
+<div class="pg" id="top">
+<section class="hero">
+<div class="wrap nav"><span></span>
+<div class="lk"><a class="nl" href="#about">What is Lokamania</a><a class="nl" href="#gallery">Gallery</a><a class="btn or" href="#join" style="padding:11px 22px;font-size:15px">Join</a></div></div>
+<div class="wrap hg">
+<div class="ht"><svg class="burst" viewBox="0 0 200 200" aria-hidden="true"><path d="M200 70 L128 82 L168 10 L104 62 L84 0 L72 66 L8 40 L58 96 L0 130 L66 132 L44 196 L100 150 L124 200 L138 140 L200 156 L150 110Z" fill="#ec693d"></path></svg>
+<img class="lg" width="520" src="/assets/sponsors/logo.png" alt="Lokamania">
+<h2 class="d sub">Egypt's local brands,<br>live and in person.</h2>
+<p class="lead">A one of a kind marketplace bringing Egypt's most exciting local brands together. Discover new names, meet the people behind them, and experience the best of local shopping, all in one place.</p>
+</div>
+<div class="col"><figure class="po a"><img src="/assets/home/e08_1.jpg" alt="Lokamania, from the event"></figure><figure class="po b"><img src="/assets/home/e08_3.jpg" alt="Lokamania, from the event"></figure><figure class="po c"><img src="/assets/home/e08_5.jpg" alt="Lokamania, from the event"></figure><figure class="po d"><img src="/assets/home/e08_2.jpg" alt="Lokamania, from the event"></figure><span class="tp t1"></span><span class="tp t2"></span>
+<svg class="sk" viewBox="0 0 50 50" aria-hidden="true"><path d="M4 40 L20 24 M26 44 L32 22 M30 6 L44 18" fill="none" stroke="#ec693d" stroke-width="4" stroke-linecap="round"></path></svg></div>
+</div><svg class="wv" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C140 120 280 110 420 70 S700 10 860 50 S1180 120 1300 80 S1400 40 1440 50 V130 H0Z" fill="#f7f0e3"></path></svg>
+</section>
+<section class="wrap stats" aria-label="Lokamania in numbers"><svg class="tick" viewBox="0 0 50 50" aria-hidden="true"><path d="M8 10 L22 24 M26 4 L30 20 M2 30 L18 32" fill="none" stroke="#ec693d" stroke-width="4" stroke-linecap="round"></path></svg>
+<div class="stat"><div class="n">500+</div><div class="l">Brands joined</div></div>
+<div class="stat"><div class="n">100M+</div><div class="l">EGP revenue</div></div>
+<div class="stat"><div class="n">150K+</div><div class="l">Shoppers</div></div>
+<div class="stat"><div class="n">10</div><div class="l">Editions</div></div>
+</section>
+<section class="wrap jn" id="join">
+<p class="sb">Applications for 2027 are open</p>
+<h2 class="d">Want to be part of Lokamania in 2027?</h2><svg class="brush u" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C80 4 160 20 240 10 S360 6 396 12" fill="none" stroke="#ec693d" stroke-width="9" stroke-linecap="round"></path></svg>
+<div class="paths">
+<article class="pc"><p class="who">I'm a brand</p><h3>Be at Lokamania 2027</h3><p>Local consumer brands can apply to take part. Every application is reviewed for event fit, and spaces are limited.</p><a class="btn wh" href="/brand_applications">Apply now <svg viewBox="0 0 26 20" aria-hidden="true"><path d="M2 10 H22 M14 3 L22 10 L14 17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></article>
+<article class="pc"><p class="who">I'm a shopper</p><h3>Come to Lokamania</h3><p>Leave your details and we'll keep you in the loop.</p><a class="btn bl" href="/pass">Sign up <svg viewBox="0 0 26 20" aria-hidden="true"><path d="M2 10 H22 M14 3 L22 10 L14 17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></article>
+<article class="pc"><p class="who">I'm a sponsor</p><h3>Partner with us</h3><p>Put your name in front of 150K+ shoppers and hundreds of local brands.</p><a class="btn or" href="/sponsors">Become a sponsor <svg viewBox="0 0 26 20" aria-hidden="true"><path d="M2 10 H22 M14 3 L22 10 L14 17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></article>
+<article class="pc team"><div class="tx"><p class="who">Join the team</p><h3>Loving LOKAMANIA?</h3><p>Tell us what you're good at and where you'd love to jump in.</p><a class="btn or" href="/team">I want to join the team <svg viewBox="0 0 26 20" aria-hidden="true"><path d="M2 10 H22 M14 3 L22 10 L14 17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div>
+<div class="tcl" aria-hidden="true"><svg class="tbu" viewBox="0 0 200 200"><path d="M200 70 L128 82 L168 10 L104 62 L84 0 L72 66 L8 40 L58 96 L0 130 L66 132 L44 196 L100 150 L124 200 L138 140 L200 156 L150 110Z" fill="#ec693d"></path></svg>
+<figure class="pp a"><img loading="lazy" src="/assets/team/hero-1.jpg" alt=""></figure><figure class="pp b"><img loading="lazy" src="/assets/team/hero-2.jpg" alt=""></figure>
+<span class="ttp t1"></span><span class="ttp t2"></span>
+<svg class="tsk" viewBox="0 0 50 50"><path d="M8 10 L22 24 M26 4 L30 20 M2 30 L18 32" fill="none" stroke="#0d00f1" stroke-width="4" stroke-linecap="round"></path></svg></div></article>
+</div></section>
+<section class="wrap ab" id="about">
+<div class="hd"><p class="eb">What is Lokamania?</p><h2 class="d">A marketplace event built for local.</h2><svg class="brush u" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C80 4 160 20 240 10 S360 6 396 12" fill="none" stroke="#ec693d" stroke-width="9" stroke-linecap="round"></path></svg></div>
+<div class="tri">
+<div><div class="nn">01</div><p class="k">Discover</p><h3>Hundreds of local brands, one room</h3><p>Fashion, beauty, food, home and more, side by side. Brands meet shoppers face to face, and shoppers wander, try and buy in person.</p></div>
+<div><div class="nn">02</div><p class="k">Launch</p><h3>Where new things debut</h3><p>Brands use Lokamania to release new collections, offer event-only deals and meet the customers behind the clicks.</p></div>
+<div><div class="nn">03</div><p class="k">Shop</p><h3>Shop it all, in person</h3><p>Try, buy and experience local brands in person.</p></div>
+</div></section>
+<section class="gl" id="gallery">
+<div class="hd wrap"><p class="eb">From the event</p><h2 class="d">Lokamania, live.</h2><p class="gs">Ten editions across three venues.</p></div>
+<div class="tabs" role="tablist" aria-label="Filter photos by venue" id="tabs"></div>
+<div class="trk" id="gtrack"></div>
+<p class="sw">← Swipe to see more →</p>
+</section>
+<footer class="ft" style="margin-top:120px"><svg class="wt" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V50 C1300 90 1160 100 1000 60 S700 10 520 50 S180 100 0 60Z" fill="#f7f0e3"></path></svg>
+<div class="wrap"><p class="big d">See you at<br><b>Lokamania.</b></p>
+<div class="ftl"><a class="btn or" href="/brand_applications">Apply as a brand</a><a class="btn wh" href="/pass">Come as a shopper</a><a class="btn wh" href="/sponsors">Become a sponsor</a></div>
+<div class="fg2"><div class="links"><a href="https://instagram.com/_lokamania">@_lokamania</a><a href="mailto:connect@mylokamania.com">connect@mylokamania.com</a></div></div></div>
+</footer></div>
+
+<script>
+(function(){
+var VENUE={1:'Majarrah',2:'Majarrah',3:'U Venues',4:'U Venues',5:'Majarrah',6:'Ivory Business Park',7:'U Venues',8:'Majarrah',9:'U Venues',10:'Majarrah'};
+var TABS=[['all','All',null],['maj','Majarrah','Majarrah'],['uv','U Venues','U Venues'],['ivory','Ivory Business Park','Ivory Business Park']];
+var PH=[[1, 1], [1, 2], [1, 3], [1, 4], [1, 5], [2, 1], [2, 2], [2, 3], [2, 4], [2, 5], [3, 1], [3, 2], [3, 3], [3, 4], [3, 5], [4, 1], [4, 2], [4, 3], [4, 4], [4, 5], [5, 1], [5, 2], [5, 3], [5, 4], [5, 5], [6, 1], [6, 2], [6, 3], [6, 4], [6, 5], [7, 1], [7, 2], [7, 3], [7, 4], [7, 5], [8, 1], [8, 2], [8, 3], [8, 4], [8, 5]];
+PH.sort(function(a,b){return b[0]-a[0]||a[1]-b[1]});
+var NEWP=['3_5','4_5','5_3','5_4'];
+var tabsEl=document.getElementById('tabs'),track=document.getElementById('gtrack'),cur='all';
+function pad(n){return n<10?'0'+n:''+n}
+function render(){
+ tabsEl.innerHTML=TABS.map(function(t){var on=t[0]===cur;return '<button type="button" class="tab'+(on?' on':'')+'" role="tab" aria-selected="'+on+'" data-id="'+t[0]+'">'+t[1]+'</button>'}).join('');
+ var venue=null;TABS.forEach(function(t){if(t[0]===cur)venue=t[2]});
+ track.innerHTML=PH.filter(function(x){return !venue||VENUE[x[0]]===venue}).map(function(x,i){
+  var cap=VENUE[x[0]]+' \u00b7 Lokamania '+x[0];
+  return '<figure><img '+(i>1?'loading="lazy" ':'')+'src="/assets/home/'+(NEWP.indexOf(x[0]+'_'+x[1])>-1?'f':'e')+pad(x[0])+'_'+x[1]+'.jpg" alt="Lokamania '+x[0]+', photo '+x[1]+' of 5"><figcaption>'+cap+'</figcaption></figure>'}).join('');
+ track.scrollLeft=0}
+tabsEl.addEventListener('click',function(e){var b=e.target.closest('.tab');if(!b)return;cur=b.getAttribute('data-id');render()});
+render();
+})();
+</script>
+</body></html>
